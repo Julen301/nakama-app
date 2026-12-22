@@ -1,0 +1,90 @@
+rules_version = '2';
+
+// Reglas de seguridad de Nakama · v2 (dueño: Julen)
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function autenticado() {
+      return request.auth != null;
+    }
+
+    function esAdmin() {
+      return autenticado() && request.auth.token.admin == true;
+    }
+
+    function esCuidador(perfilId) {
+      return autenticado()
+        && request.auth.uid in get(/databases/$(database)/documents/perfiles/$(perfilId)).data.cuidadores;
+    }
+
+    // ---------- Usuarios ----------
+    match /usuarios/{uid} {
+      allow read: if (autenticado() && request.auth.uid == uid) || esAdmin();
+
+      // Al registrarse solo se puede elegir familia o profesional.
+      allow create: if autenticado()
+        && request.auth.uid == uid
+        && request.resource.data.rol in ['familia', 'profesional'];
+
+      // Nadie puede cambiarse el rol a sí mismo.
+      allow update: if autenticado()
+        && request.auth.uid == uid
+        && request.resource.data.rol == resource.data.rol;
+
+      allow delete: if esAdmin();
+    }
+
+    // ---------- Invitaciones ----------
+    match /invitaciones/{codigo} {
+      // get (código exacto) sí, list (ver todos los códigos) no.
+      allow get: if autenticado();
+      allow list: if esAdmin();
+      allow create: if esCuidador(request.resource.data.perfilId)
+        && request.resource.data.creadoPor == request.auth.uid;
+      allow delete: if esAdmin()
+        || (autenticado() && resource.data.creadoPor == request.auth.uid);
+    }
+
+    // ---------- Perfiles ----------
+    match /perfiles/{perfilId} {
+      // Se comprueba con el propio documento para que funcione la consulta
+      // "perfiles donde soy cuidador" de la pantalla de inicio.
+      allow read: if (autenticado() && request.auth.uid in resource.data.cuidadores) || esAdmin();
+
+      allow create: if autenticado()
+        && request.resource.data.creadoPor == request.auth.uid
+        && request.resource.data.cuidadores == [request.auth.uid];
+
+      allow update: if esCuidador(perfilId) || esAdmin() || unirseConInvitacion(perfilId);
+
+      allow delete: if esAdmin()
+        || (autenticado() && resource.data.creadoPor == request.auth.uid);
+
+      // Un usuario solo puede añadirse a sí mismo, con un código válido y sin tocar nada más.
+      function unirseConInvitacion(perfilId) {
+        let codigo = request.resource.data.ultimaInvitacion;
+        let invitacion = get(/databases/$(database)/documents/invitaciones/$(codigo)).data;
+        return autenticado()
+          && invitacion.perfilId == perfilId
+          && invitacion.expiraEn > request.time
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['cuidadores', 'ultimaInvitacion'])
+          && request.resource.data.cuidadores.toSet()
+               == resource.data.cuidadores.toSet().union([request.auth.uid].toSet());
+      }
+
+      // Fotos propias en base64 (Storage es de pago): máximo ~270 KB de texto.
+      match /fotos/{fotoId} {
+        allow read, delete: if esCuidador(perfilId) || esAdmin();
+        allow create: if esCuidador(perfilId)
+          && request.resource.data.datos is string
+          && request.resource.data.datos.size() < 280000;
+      }
+
+      // Tableros, agenda, emociones, registros y notas: solo cuidadores.
+      match /{subcoleccion}/{docId} {
+        allow read, write: if subcoleccion != 'fotos' && (esCuidador(perfilId) || esAdmin());
+      }
+    }
+  }
+}

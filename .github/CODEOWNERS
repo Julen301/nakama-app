@@ -1,0 +1,34 @@
+# Dueños de cada zona: GitHub pide su revisión automáticamente.
+# Sustituye los @usuario-... por los nombres de usuario reales de GitHub.
+# Si una ruta encaja con varias líneas, manda la última.
+
+*                                               @usuario-julen
+/lib/app/                                       @usuario-julen
+/lib/app/theme/                                 @usuario-manel
+/lib/core/services/                             @usuario-julen
+/lib/core/utils/                                @usuario-julen
+/lib/models/                                    @usuario-julen
+/lib/repositories/                              @usuario-julen
+/lib/widgets/                                   @usuario-manel
+/lib/features/auth/                             @usuario-manel
+/lib/features/perfiles/                         @usuario-evi
+/lib/features/comunicador/                      @usuario-manel
+/lib/features/voz/                              @usuario-aleix
+/lib/features/tableros/                         @usuario-manel
+/lib/features/agenda/                           @usuario-evi
+/lib/features/emociones/                        @usuario-evi
+/lib/features/juegos/menu/                      @usuario-manel
+/lib/features/juegos/encuentra/                 @usuario-manel
+/lib/features/juegos/parejas/                   @usuario-evi
+/lib/features/juegos/frase/                     @usuario-aleix
+/lib/features/notas/                            @usuario-aleix
+/lib/features/panel/                            @usuario-evi
+/lib/features/ayuda/                            @usuario-aleix
+/lib/features/ajustes/                          @usuario-aleix
+/test/                                          @usuario-aleix
+/assets/images/                                 @usuario-manel
+/lib/core/services/datos_ejemplo.dart           @usuario-aleix
+/lib/core/utils/frases.dart                     @usuario-aleix
+/lib/repositories/agenda_repository.dart        @usuario-evi
+/lib/repositories/emocion_repository.dart       @usuario-evi
+/firestore.rules                                @usuario-julen
