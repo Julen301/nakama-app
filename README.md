@@ -1,34 +1,31 @@
 # Nakama
 
-Nakama es una aplicación de comunicación con pictogramas para personas que no pueden comunicarse hablando. Es el proyecto de segundo curso de DAM en iLERNA de Julen, Evi, Manel y Aleix, hecho con Flutter y Firebase.
+Soy Julen, estudiante de segundo de DAM en iLERNA, y Nakama es el proyecto que estoy haciendo con Evi, Manel y Aleix. Es una app para personas que no pueden comunicarse hablando: tocan dibujos, forman una frase y el móvil la dice en voz alta. La familia y los profesionales que las cuidan entran en el mismo perfil y lo preparan con ellas.
 
-Este repositorio empieza vacío a propósito. Solo tiene la estructura de carpetas, las normas del equipo y la configuración. Cada carpeta lleva un archivo LEEME.md que dice de quién es y qué va dentro, y el código lo escribe cada uno en su zona y en su rama.
+El nombre sale de One Piece, donde nakama son los compañeros de tripulación. Nos pareció que encajaba, porque la idea es que nadie se quede solo por no poder hablar.
 
-## Qué hace cada uno
+La hacemos con Flutter y Firebase, y todo lo que usamos es gratis.
 
-| Persona | Su parte |
-| --- | --- |
-| Julen | Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación |
-| Evi | Inicio, menú del perfil, agenda y emociones con sus datos, mensajes y fechas, panel, menú de juegos y el juego Parejas |
-| Manel | Tema y componentes, entrada y registro, servicio de ARASAAC, comunicar, tableros con sus datos y el juego Encuentra |
-| Aleix | Ajustes, notas con sus datos, servicios de voz, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase |
+## Cómo está este repositorio
 
-## Ramas para empezar
+Lo he dejado vacío a propósito. Están las carpetas, las normas y la configuración, pero nada de código, porque cada uno escribe su parte. En cada carpeta he puesto un LEEME.md que explica de quién es, qué archivos van dentro y cuándo está terminada. Leedlo antes de empezar.
 
-| Persona | Rama del bloque 1 |
-| --- | --- |
-| Julen | feature/julen/setup |
-| Evi | feature/evi/modelos-agenda |
-| Manel | feature/manel/identidad-visual |
-| Aleix | docs/aleix/negocio-y-pruebas y feature/aleix/ajustes-notas |
+## Quién hace qué
 
-El resto de ramas las crea cada uno desde develop al empezar la tarea. Los nombres están en la hoja de seguimiento del Drive.
+| Persona | Su parte | Rama para empezar |
+| --- | --- | --- |
+| Julen | Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación | feature/julen/setup |
+| Evi | Inicio, menú del perfil, agenda y emociones con sus datos, mensajes y fechas, panel, menú de juegos y el juego Parejas | feature/evi/modelos-agenda |
+| Manel | Tema y componentes, entrada y registro, servicio de ARASAAC, comunicar, tableros con sus datos y el juego Encuentra | feature/manel/identidad-visual |
+| Aleix | Ajustes, notas con sus datos, servicios de voz, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase | feature/aleix/ajustes-notas para el código y docs/aleix/negocio-y-pruebas para el estudio de mercado |
 
-Todo se junta en develop mediante pull requests. La rama main solo se toca el día 18, con la versión v0.9, y el día 24, con la v1.0.
+Las demás ramas las creáis vosotros desde develop cuando os toque la tarea. Los nombres están en la hoja de seguimiento del Drive.
 
-## Primer paso, solo Julen
+Cuando acabéis algo, abrid un pull request a develop. En main no subáis nada: la toco yo el día 18, con la v0.9, y el día 24, con la v1.0.
 
-Julen crea las carpetas de Android y web y conecta Firebase en su rama, y después lo junta con develop para que nadie más tenga que hacerlo.
+## Lo primero lo hago yo
+
+Antes de que la app os arranque tengo que crear las carpetas de Android y web y conectar Firebase. Lo hago en mi rama y luego lo junto con develop. Dejo aquí los comandos por si hay que repetirlo:
 
 ```bash
 flutter create . --platforms=android,web
@@ -36,9 +33,15 @@ flutter pub get
 flutterfire configure --project=veu-dam --platforms=android,web
 ```
 
-En android/app/build.gradle.kts hay que poner minSdk = 23, porque Firebase lo pide. También hay que borrar test/widget_test.dart, que lo crea Flutter y no sirve para Nakama, y añadir a android/app/src/main/AndroidManifest.xml los permisos de internet y de micrófono.
+Después quedan tres cosas a mano:
 
-## El resto del equipo
+- Poner minSdk = 23 en android/app/build.gradle.kts, porque Firebase lo pide.
+- Añadir los permisos de internet y de micrófono en android/app/src/main/AndroidManifest.xml.
+- Borrar test/widget_test.dart, que lo crea Flutter y aquí no sirve.
+
+## Para empezar vosotros
+
+Cambiad tu-rama por la vuestra:
 
 ```bash
 git clone https://github.com/Julen301/nakama-app.git
@@ -47,6 +50,8 @@ git switch tu-rama
 git pull origin develop
 flutter pub get
 ```
+
+Hasta que yo junte mi primer pull request no hay código y la app no arranca. Es normal, podéis ir avanzando con vuestros archivos.
 
 ## Dónde va cada cosa
 
@@ -61,26 +66,24 @@ test               pruebas automáticas
 docs               guías y tareas
 ```
 
-Abre el LEEME.md de la carpeta en la que vayas a trabajar. Dice qué archivos hay que crear, en qué orden y cuándo está terminado.
+## Las guías
 
-## Documentación
+Vuestras tareas están explicadas paso a paso: [Julen](docs/TAREAS_JULEN.md), [Evi](docs/TAREAS_EVI.md), [Manel](docs/TAREAS_MANEL.md) y [Aleix](docs/TAREAS_ALEIX.md). El calendario completo está en el [plan de 24 días](docs/REPARTO.md).
 
-| Documento | Para qué sirve |
-| --- | --- |
-| [Normas de trabajo](CONTRIBUTING.md) | Ramas, commits y revisiones |
-| [Guía de instalación](docs/GUIA_INSTALACION.md) | Preparar el ordenador y arrancar la app |
-| [Guía de usuario](docs/GUIA_USUARIO.md) | Cómo se usa Nakama |
-| [Guía de administrador](docs/GUIA_ADMINISTRADOR.md) | Mantener Firebase, publicar y resolver problemas |
-| [Arquitectura y modelo de datos](docs/ARQUITECTURA.md) | Cómo está hecha la app y qué se guarda |
-| [Plan de 24 días y reparto](docs/REPARTO.md) | Quién hace qué y cuándo |
-| [Comandos de Git del equipo](docs/COMANDOS_GIT.md) | Los comandos de cada día |
-| [Guía de diseño](docs/GUIA_DISENO.md) | Colores, estilo y accesibilidad |
-| [Casos de prueba](docs/CASOS_DE_PRUEBA.md) | Las 40 pruebas. Los resultados se apuntan en el Drive |
-| [Privacidad y protección de datos](docs/PRIVACIDAD.md) | Qué datos se guardan y quién los ve |
-| [Nakama a coste cero](docs/COSTE_CERO.md) | Por qué todo es gratis |
+Para programar necesitaréis la [guía de instalación](docs/GUIA_INSTALACION.md), las [normas de trabajo](CONTRIBUTING.md) y los [comandos de Git](docs/COMANDOS_GIT.md). Si no sabéis dónde se guarda un dato, mirad la [arquitectura](docs/ARQUITECTURA.md). Los colores están en la [guía de diseño](docs/GUIA_DISENO.md).
 
-Las tareas de cada uno, paso a paso: [Julen](docs/TAREAS_JULEN.md), [Evi](docs/TAREAS_EVI.md), [Manel](docs/TAREAS_MANEL.md) y [Aleix](docs/TAREAS_ALEIX.md).
+El resto es para cuando la app funcione:
 
-Los mismos documentos están en el Drive del equipo, con portada. Si cambiáis uno, cambiad también el otro.
+- [Guía de usuario](docs/GUIA_USUARIO.md)
+- [Guía de administrador](docs/GUIA_ADMINISTRADOR.md)
+- [Casos de prueba](docs/CASOS_DE_PRUEBA.md), que son 40. Los resultados se apuntan en el Drive
+- [Privacidad y protección de datos](docs/PRIVACIDAD.md)
+- [Nakama a coste cero](docs/COSTE_CERO.md), con lo que usamos y por qué es gratis
+
+En el Drive están los mismos documentos con portada. Si cambiáis uno, cambiad también el otro.
+
+Si os atascáis más de media hora, preguntad en el grupo. Prefiero que me aviséis el mismo día a enterarme en la reunión del lunes.
+
+## Pictogramas
 
 Los pictogramas son de Sergio Palao para ARASAAC (https://arasaac.org), propiedad del Gobierno de Aragón, con licencia Creative Commons BY-NC-SA.
