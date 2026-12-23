@@ -18,7 +18,7 @@ Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 perfil_repository.dart y el tema.
 
 ## Cómo hacerlo
-
+S
 ### Tarea 2 de Evi: Pantalla de inicio
 
 Días 4-6. Rama: feature/evi/inicio-perfil.
