@@ -23,7 +23,7 @@ Solo la lógica. No necesitan móvil ni internet.
 
 ## Cómo hacerlo
 
-### Tarea 9 de Aleix: Quince pruebas automáticas de la lógica
+### Tarea 11 de Aleix: Quince pruebas automáticas de la lógica
 
 Días 13-18. Rama: test/aleix/automaticas.
 

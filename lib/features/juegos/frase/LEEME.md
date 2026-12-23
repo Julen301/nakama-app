@@ -18,7 +18,7 @@ Las piezas de lib/features/juegos/menu, la voz y registro_repository.dart.
 
 ## Cómo hacerlo
 
-### Tarea 10 de Aleix: Juego Haz la frase
+### Tarea 12 de Aleix: Juego Haz la frase
 
 Días 13-18. Rama: feature/aleix/juego-frase.
 

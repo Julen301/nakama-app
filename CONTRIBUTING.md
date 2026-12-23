@@ -27,28 +27,34 @@ Cada carpeta del código tiene un responsable. Si necesitas cambiar algo fuera d
 | Carpeta | Responsable |
 | --- | --- |
 | lib/main.dart y lib/app, salvo lib/app/theme | Julen |
-| lib/models | Julen |
-| lib/core, salvo los datos de ejemplo y la limpieza de frases | Julen |
-| lib/repositories, salvo agenda y emociones | Julen |
+| lib/models, salvo nota.dart, agenda.dart y emocion.dart | Julen |
+| lib/core/services/firebase_providers.dart y lib/core/utils/prediccion.dart | Julen |
+| lib/repositories/auth_repository.dart, lib/repositories/perfil_repository.dart y lib/repositories/registro_repository.dart | Julen |
 | firestore.rules y pubspec.yaml | Julen |
 | lib/features/perfiles | Evi |
 | lib/features/agenda | Evi |
 | lib/features/emociones | Evi |
 | lib/features/panel | Evi |
-| lib/features/juegos/parejas | Evi |
+| lib/features/juegos/menu y lib/features/juegos/parejas | Evi |
 | lib/repositories/agenda_repository.dart y lib/repositories/emocion_repository.dart | Evi |
+| lib/models/agenda.dart y lib/models/emocion.dart | Evi |
+| lib/widgets/estados.dart y lib/core/utils/fechas.dart | Evi |
 | lib/app/theme | Manel |
-| lib/widgets y assets | Manel |
+| lib/widgets, salvo estados.dart, y assets | Manel |
 | lib/features/auth | Manel |
 | lib/features/comunicador | Manel |
 | lib/features/tableros | Manel |
-| lib/features/juegos/menu y lib/features/juegos/encuentra | Manel |
+| lib/features/juegos/encuentra | Manel |
+| lib/core/services/arasaac_service.dart | Manel |
+| lib/repositories/tablero_repository.dart y lib/repositories/foto_repository.dart | Manel |
 | lib/features/ajustes | Aleix |
 | lib/features/notas | Aleix |
 | lib/features/voz | Aleix |
 | lib/features/ayuda | Aleix |
 | lib/features/juegos/frase | Aleix |
 | lib/core/services/datos_ejemplo.dart y lib/core/utils/frases.dart | Aleix |
+| lib/models/nota.dart y lib/repositories/nota_repository.dart | Aleix |
+| lib/core/services/tts_service.dart y lib/core/services/voz_service.dart | Aleix |
 | test | Aleix |
 
 Hay tres archivos que usa todo el mundo y que solo cambia Julen, que son pubspec.yaml, app_router.dart y app_constants.dart. Si necesitas una librería nueva, una pantalla nueva en el menú o una constante, pídeselo a él.

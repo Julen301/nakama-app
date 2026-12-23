@@ -19,7 +19,7 @@ Las imágenes se declaran en pubspec.yaml. Pide el cambio a Julen.
 
 ## Cómo hacerlo
 
-### Tarea 9 de Manel: Logo e icono definitivos y pantalla Acerca de Nakama con los créditos
+### Tarea 11 de Manel: Logo e icono definitivos y pantalla Acerca de Nakama con los créditos
 
 Días 13-18. Rama: feature/manel/logo-icono.
 

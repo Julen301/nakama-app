@@ -10,7 +10,7 @@ Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 | Archivo | Qué hace |
 | --- | --- |
-| fechas.dart | Convierte y escribe fechas |
+| fechas.dart | De Evi. Convierte y escribe fechas |
 | prediccion.dart | Las sugerencias que aprenden |
 | frases.dart | De Aleix. Limpia la frase antes de buscar dibujos |
 
@@ -20,7 +20,7 @@ Nada.
 
 ## Cómo hacerlo
 
-### Tarea 8 de Julen: Lógica de las sugerencias que aprenden
+### Tarea 7 de Julen: Lógica de las sugerencias que aprenden
 
 Días 7-12. Rama: feature/julen/sugerencias.
 
@@ -30,6 +30,17 @@ Días 7-12. Rama: feature/julen/sugerencias.
 4. Escríbelo sin nada de pantalla, para que Aleix lo pueda probar con pruebas automáticas.
 
 Terminada cuando: Con frases guardadas, propone la palabra que suele venir después.
+
+### Tarea 5 de Evi: Mensajes de vacío, carga y error, y funciones de fechas
+
+Días 1-3. Rama: feature/evi/base.
+
+1. Haz tres mensajes que se puedan usar en cualquier pantalla: no hay nada todavía, cargando y algo ha fallado.
+2. El de error se explica con palabras normales y lleva un botón para volver a intentarlo.
+3. Escribe las funciones que convierten una fecha en texto y calculan el identificador del día.
+4. Pruébalas con el cambio de mes y de año.
+
+Terminada cuando: Los demás los usan en sus pantallas.
 
 ## Cómo se prueba
 

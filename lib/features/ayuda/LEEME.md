@@ -20,7 +20,7 @@ Las rutas de la app, para llevar a cada pantalla.
 
 ## Cómo hacerlo
 
-### Tarea 6 de Aleix: Ayudante: los temas y el buscador de respuestas
+### Tarea 8 de Aleix: Ayudante: los temas y el buscador de respuestas
 
 Días 7-12. Rama: feature/aleix/ayudante.
 
@@ -31,7 +31,7 @@ Días 7-12. Rama: feature/aleix/ayudante.
 
 Terminada cuando: Responde a las preguntas de la lista y dice que no lo sabe cuando no lo sabe.
 
-### Tarea 7 de Aleix: Ayudante: pantalla de chat y visita guiada
+### Tarea 9 de Aleix: Ayudante: pantalla de chat y visita guiada
 
 Días 7-12. Rama: feature/aleix/ayudante.
 

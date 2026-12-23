@@ -18,13 +18,13 @@ Las piezas de lib/features/juegos/menu y la voz.
 
 ## Cómo hacerlo
 
-### Tarea 10 de Manel: Menú de Juegos y juego Encuentra
+### Tarea 12 de Manel: Juego Encuentra
 
 Días 13-18. Rama: feature/manel/juego-encuentra.
 
-1. El menú tiene una tarjeta por juego.
-2. Nakama dice una palabra y se toca su dibujo. Empieza con dos opciones y sube hasta cuatro.
-3. Con cinco aciertos sale la pantalla final. Prepara las piezas comunes para los otros dos juegos.
+1. Nakama dice una palabra y se toca su dibujo.
+2. Empieza con dos opciones y sube hasta cuatro.
+3. Con cinco aciertos sale la pantalla final.
 
 Terminada cuando: Se juega entero con los pictogramas del perfil.
 

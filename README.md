@@ -8,10 +8,10 @@ Este repositorio empieza vacío a propósito. Solo tiene la estructura de carpet
 
 | Persona | Su parte |
 | --- | --- |
-| Julen | Firebase, modelos, repositorios, servicios, sugerencias, cuentas, modo sin conexión y publicación |
-| Evi | Inicio, menú del perfil, agenda, cómo me siento, panel y el juego Parejas |
-| Manel | Tema y componentes, entrada y registro, comunicar, tableros y el juego Encuentra |
-| Aleix | Ajustes, notas, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase |
+| Julen | Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación |
+| Evi | Inicio, menú del perfil, agenda y emociones con sus datos, mensajes y fechas, panel, menú de juegos y el juego Parejas |
+| Manel | Tema y componentes, entrada y registro, servicio de ARASAAC, comunicar, tableros con sus datos y el juego Encuentra |
+| Aleix | Ajustes, notas con sus datos, servicios de voz, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase |
 
 ## Ramas para empezar
 

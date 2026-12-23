@@ -18,7 +18,7 @@ agenda_repository.dart, el buscador de pictogramas y la voz.
 
 ## Cómo hacerlo
 
-### Tarea 5 de Evi: Agenda: añadir pasos con dibujo y hora, cambiar la hora y quitar
+### Tarea 6 de Evi: Agenda: añadir pasos con dibujo y hora, cambiar la hora y quitar
 
 Días 7-12. Rama: feature/evi/agenda.
 
@@ -28,7 +28,7 @@ Días 7-12. Rama: feature/evi/agenda.
 
 Terminada cuando: Se prepara la rutina de un día entero.
 
-### Tarea 6 de Evi: Agenda: destacar lo que toca, marcar como hecho y cambiar de día
+### Tarea 7 de Evi: Agenda: destacar lo que toca, marcar como hecho y cambiar de día
 
 Días 7-12. Rama: feature/evi/agenda.
 

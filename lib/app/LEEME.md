@@ -20,13 +20,13 @@ El tema de Manel y los repositorios.
 
 ## Cómo hacerlo
 
-### Tarea 3 de Julen: Constantes y modelos: usuario, perfil, pictograma, tablero, agenda, emoción, registro y nota
+### Tarea 3 de Julen: Constantes y modelos: usuario, perfil, pictograma, tablero y registro
 
 Días 2. Rama: feature/julen/setup.
 
 1. Escribe las constantes con los nombres de las colecciones de Firestore.
 2. Crea un archivo por modelo con sus campos, el método fromMap para leer y toMap para guardar.
-3. Añade copyWith en los que se editan, como tablero y paso de agenda.
+3. Añade copyWith en los que se editan, como tablero.
 4. Avisa por el grupo cuando esté en develop, porque todos lo esperan.
 
 Terminada cuando: Los modelos se convierten desde y hacia Firestore.

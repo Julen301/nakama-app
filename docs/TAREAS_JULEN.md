@@ -1,6 +1,6 @@
 # Mis tareas, Julen
 
-Julen, aquí está todo lo que tienes que hacer, en orden y explicado paso a paso. Tu parte de Nakama es esta: Firebase, modelos, repositorios, servicios, sugerencias, cuentas, modo sin conexión y publicación.
+Julen, aquí está todo lo que tienes que hacer, en orden y explicado paso a paso. Tu parte de Nakama es esta: Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación.
 
 ## Antes de empezar
 
@@ -9,16 +9,16 @@ Julen, aquí está todo lo que tienes que hacer, en orden y explicado paso a pas
 3. Lee la Guía de usuario, para saber cómo tiene que funcionar la app terminada.
 4. Mira en Arquitectura cómo se organizan las carpetas y los datos.
 
-El repositorio Julen301/nakama-app empieza vacío y cada uno programa su parte. En el repositorio Julen301/veu, de cuando la app se llamaba VEU, la rama version-completa tiene una versión de referencia para resolver dudas. No la copies sin más: tendrás que explicar tu código al jurado.
+El repositorio Julen301/nakama-app empieza vacío y cada uno programa su parte. Para resolver dudas tienes el código de consulta de tu parte en el Drive, en tu carpeta de 11 Equipo. No lo copies sin más: tendrás que explicar tu código al jurado.
 
 Tu trabajo lo revisa una persona distinta en cada bloque: Evi, Manel y Aleix, por ese orden.
 
 ## Tus archivos
 
 - lib/main.dart y lib/app, salvo lib/app/theme
-- lib/models
-- lib/core, salvo los datos de ejemplo y la limpieza de frases
-- lib/repositories, salvo agenda y emociones
+- lib/models, salvo nota.dart, agenda.dart y emocion.dart
+- lib/core/services/firebase_providers.dart y lib/core/utils/prediccion.dart
+- lib/repositories/auth_repository.dart, lib/repositories/perfil_repository.dart y lib/repositories/registro_repository.dart
 - firestore.rules y pubspec.yaml
 
 Si necesitas cambiar algo fuera de esta lista, avisa antes a su dueño.
@@ -29,20 +29,19 @@ Si necesitas cambiar algo fuera de esta lista, avisa antes a su dueño.
 | --- | --- | --- |
 | 1 | Crear el proyecto VEU-DAM de Firebase y publicar las reglas v2 | 1-6 |
 | 2 | Crear las carpetas de Android y web en nakama-app y conectar Firebase | 1 |
-| 3 | Constantes y modelos: usuario, perfil, pictograma, tablero, agenda, emoción, registro y nota | 2 |
+| 3 | Constantes y modelos: usuario, perfil, pictograma, tablero y registro | 2 |
 | 4 | Router con todas las rutas y pantallas provisionales | 3 |
-| 5 | Repositorios de cuentas, perfiles con invitaciones, tableros, fotos, registros y notas | 3-4 |
-| 6 | Servicios de ARASAAC y de voz (leer y escuchar) | 4 |
-| 7 | Dar acceso a Evi, Manel y Aleix a GitHub, Firebase y Drive | 1-6 |
-| 8 | Lógica de las sugerencias que aprenden | 7-12 |
-| 9 | Recuperar la contraseña, borrar la cuenta y borrar o salir de un perfil | 7-12 |
-| 10 | Probar y juntar los pull requests del bloque 2 | 7-12 |
-| 11 | Modo sin conexión con aviso visible | 13-18 |
-| 12 | Versión web en Firebase Hosting y APK para los móviles | 13-18 |
-| 13 | Probar las reglas con una cuenta ajena | 13-18 |
-| 14 | Juntar develop con main y crear la versión v0.9 | 18 |
-| 15 | Memoria: introducción, arquitectura, base de datos, seguridad y planificación real | 19-24 |
-| 16 | Versión v1.0 y coordinar los dos ensayos | 24 |
+| 5 | Repositorios de cuentas, perfiles con invitaciones y registros | 3-4 |
+| 6 | Dar acceso a Evi, Manel y Aleix a GitHub, Firebase y Drive | 1-6 |
+| 7 | Lógica de las sugerencias que aprenden | 7-12 |
+| 8 | Recuperar la contraseña, borrar la cuenta y borrar o salir de un perfil | 7-12 |
+| 9 | Probar y juntar los pull requests del bloque 2 | 7-12 |
+| 10 | Modo sin conexión con aviso visible | 13-18 |
+| 11 | Versión web en Firebase Hosting y APK para los móviles | 13-18 |
+| 12 | Probar las reglas con una cuenta ajena | 13-18 |
+| 13 | Juntar develop con main y crear la versión v0.9 | 18 |
+| 14 | Memoria: introducción, arquitectura, base de datos, seguridad y planificación real | 19-24 |
+| 15 | Versión v1.0 y coordinar los dos ensayos | 24 |
 
 ## Bloque 1, días 1 a 6, la base
 
@@ -66,13 +65,13 @@ Rama: feature/julen/setup. Sigue los comandos del README. Borra el test/widget_t
 
 Terminada cuando: La app vacía arranca en el emulador.
 
-### Tarea 3. Constantes y modelos: usuario, perfil, pictograma, tablero, agenda, emoción, registro y nota
+### Tarea 3. Constantes y modelos: usuario, perfil, pictograma, tablero y registro
 
-Rama: feature/julen/setup. Van en lib/app/constants y lib/models. Los campos están en docs/ARQUITECTURA.md. Todos los necesitan, por eso van los primeros.
+Rama: feature/julen/setup. Van en lib/app/constants y lib/models. Los campos están en docs/ARQUITECTURA.md. Todos los necesitan, por eso van los primeros. El modelo de nota es de Aleix y los de agenda y emoción son de Evi.
 
 1. Escribe las constantes con los nombres de las colecciones de Firestore.
 2. Crea un archivo por modelo con sus campos, el método fromMap para leer y toMap para guardar.
-3. Añade copyWith en los que se editan, como tablero y paso de agenda.
+3. Añade copyWith en los que se editan, como tablero.
 4. Avisa por el grupo cuando esté en develop, porque todos lo esperan.
 
 Terminada cuando: Los modelos se convierten desde y hacia Firestore.
@@ -87,28 +86,17 @@ Rama: feature/julen/setup. Va en lib/app/routes. Cada compañero sustituye despu
 
 Terminada cuando: Se llega a todas las pantallas, aunque estén vacías.
 
-### Tarea 5. Repositorios de cuentas, perfiles con invitaciones, tableros, fotos, registros y notas
+### Tarea 5. Repositorios de cuentas, perfiles con invitaciones y registros
 
-Rama: feature/julen/datos. Van en lib/repositories. Los de agenda y emociones son de Evi.
+Rama: feature/julen/datos. Van en lib/repositories. Los de tableros y fotos son de Manel, el de notas es de Aleix y los de agenda y emociones son de Evi.
 
 1. Empieza por las cuentas: registrarse, entrar, salir y leer los datos del usuario.
 2. Sigue con los perfiles: crear, listar los propios, invitar con código y unirse.
-3. Haz tableros, fotos, registros y notas con lectura en tiempo real.
-4. Las fotos se guardan comprimidas en Firestore, con un máximo de 200 KB.
+3. Termina con los registros, que guardan cada frase dicha y leen las últimas.
 
 Terminada cuando: Dos cuentas comparten un perfil y una tercera sin código no lo ve.
 
-### Tarea 6. Servicios de ARASAAC y de voz (leer y escuchar)
-
-Rama: feature/julen/servicios. Van en lib/core/services. Usan http, flutter_tts y speech_to_text.
-
-1. ArasaacService busca una palabra y guarda el resultado en memoria para no repetir la petición.
-2. TtsService lee un texto en español con la velocidad del perfil. En la web la velocidad normal es 1,0 y en el móvil 0,5.
-3. VozService escucha por el micrófono y devuelve el texto.
-
-Terminada cuando: Buscar agua devuelve pictogramas y el móvil dice una frase.
-
-### Tarea 7. Dar acceso a Evi, Manel y Aleix a GitHub, Firebase y Drive
+### Tarea 6. Dar acceso a Evi, Manel y Aleix a GitHub, Firebase y Drive
 
 Cuando tengas sus usuarios de GitHub, ponlos en .github/CODEOWNERS.
 
@@ -120,7 +108,7 @@ Terminada cuando: Los tres entran en los tres sitios.
 
 ## Bloque 2, días 7 a 12, la comunicación
 
-### Tarea 8. Lógica de las sugerencias que aprenden
+### Tarea 7. Lógica de las sugerencias que aprenden
 
 Rama: feature/julen/sugerencias. Va en lib/core/utils. Cuenta qué palabra sigue a cada otra y da más peso a lo dicho a la misma hora. Manel hace la parte que se ve.
 
@@ -131,7 +119,7 @@ Rama: feature/julen/sugerencias. Va en lib/core/utils. Cuenta qué palabra sigue
 
 Terminada cuando: Con frases guardadas, propone la palabra que suele venir después.
 
-### Tarea 9. Recuperar la contraseña, borrar la cuenta y borrar o salir de un perfil
+### Tarea 8. Recuperar la contraseña, borrar la cuenta y borrar o salir de un perfil
 
 Rama: feature/julen/cuenta. Es necesario antes de que lo prueben familias de verdad.
 
@@ -142,7 +130,7 @@ Rama: feature/julen/cuenta. Es necesario antes de que lo prueben familias de ver
 
 Terminada cuando: Las cuatro acciones funcionan y piden confirmación.
 
-### Tarea 10. Probar y juntar los pull requests del bloque 2
+### Tarea 9. Probar y juntar los pull requests del bloque 2
 
 Prueba cada uno en el emulador antes de juntarlo.
 
@@ -154,7 +142,7 @@ Terminada cuando: Todos juntados en develop.
 
 ## Bloque 3, días 13 a 18, juegos, panel y pruebas
 
-### Tarea 11. Modo sin conexión con aviso visible
+### Tarea 10. Modo sin conexión con aviso visible
 
 Rama: feature/julen/sin-conexion. Al volver la conexión, los cambios se sincronizan solos.
 
@@ -164,7 +152,7 @@ Rama: feature/julen/sin-conexion. Al volver la conexión, los cambios se sincron
 
 Terminada cuando: En modo avión funciona lo ya cargado y aparece el aviso.
 
-### Tarea 12. Versión web en Firebase Hosting y APK para los móviles
+### Tarea 11. Versión web en Firebase Hosting y APK para los móviles
 
 Rama: feature/julen/publicar. Son lo que se usará en las pruebas y en la demo.
 
@@ -174,7 +162,7 @@ Rama: feature/julen/publicar. Son lo que se usará en las pruebas y en la demo.
 
 Terminada cuando: Enlace web y APK instalado en dos móviles.
 
-### Tarea 13. Probar las reglas con una cuenta ajena
+### Tarea 12. Probar las reglas con una cuenta ajena
 
 Rama: test/julen/seguridad. Apunta el resultado en 05 Pruebas.
 
@@ -184,7 +172,7 @@ Rama: test/julen/seguridad. Apunta el resultado en 05 Pruebas.
 
 Terminada cuando: Sin código no se ve nada de un perfil ajeno.
 
-### Tarea 14. Juntar develop con main y crear la versión v0.9
+### Tarea 13. Juntar develop con main y crear la versión v0.9
 
 Rama: main. Es el hito de la app completa.
 
@@ -195,7 +183,7 @@ Terminada cuando: Etiqueta v0.9 en GitHub.
 
 ## Bloque 4, días 19 a 24, documentación y presentación
 
-### Tarea 15. Memoria: introducción, arquitectura, base de datos, seguridad y planificación real
+### Tarea 14. Memoria: introducción, arquitectura, base de datos, seguridad y planificación real
 
 Rama: docs/julen/memoria. Cuenta también lo que se retrasó y cómo se resolvió.
 
@@ -205,7 +193,7 @@ Rama: docs/julen/memoria. Cuenta también lo que se retrasó y cómo se resolvi�
 
 Terminada cuando: Capítulos en 07 Documentación.
 
-### Tarea 16. Versión v1.0 y coordinar los dos ensayos
+### Tarea 15. Versión v1.0 y coordinar los dos ensayos
 
 Rama: main. El día 22 se congela el código.
 

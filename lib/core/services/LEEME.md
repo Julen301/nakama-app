@@ -11,9 +11,9 @@ Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 | Archivo | Qué hace |
 | --- | --- |
 | firebase_providers.dart | Acceso a Auth y a Firestore |
-| arasaac_service.dart | Busca pictogramas y da la dirección de cada imagen |
-| tts_service.dart | Lee en voz alta |
-| voz_service.dart | Escucha y devuelve texto |
+| arasaac_service.dart | De Manel. Busca pictogramas y da la dirección de cada imagen |
+| tts_service.dart | De Aleix. Lee en voz alta |
+| voz_service.dart | De Aleix. Escucha y devuelve texto |
 | datos_ejemplo.dart | De Aleix. Crea los tableros y la agenda de ejemplo |
 
 ## Qué necesita
@@ -22,15 +22,26 @@ Los paquetes http, flutter_tts y speech_to_text.
 
 ## Cómo hacerlo
 
-### Tarea 6 de Julen: Servicios de ARASAAC y de voz (leer y escuchar)
+### Tarea 5 de Manel: Servicio de ARASAAC
 
-Días 4. Rama: feature/julen/servicios.
+Días 3-4. Rama: feature/manel/servicio-arasaac.
 
-1. ArasaacService busca una palabra y guarda el resultado en memoria para no repetir la petición.
-2. TtsService lee un texto en español con la velocidad del perfil. En la web la velocidad normal es 1,0 y en el móvil 0,5.
-3. VozService escucha por el micrófono y devuelve el texto.
+1. Haz una función que pida a la API de ARASAAC los pictogramas de una palabra.
+2. Guarda el resultado en memoria para no repetir la petición.
+3. Haz otra función que dé la dirección de la imagen de un pictograma.
+4. Si no hay internet, devuelve una lista vacía y no dejes que la app falle.
 
-Terminada cuando: Buscar agua devuelve pictogramas y el móvil dice una frase.
+Terminada cuando: Buscar agua devuelve pictogramas.
+
+### Tarea 6 de Aleix: Servicios de voz: leer y escuchar
+
+Días 3-4. Rama: feature/aleix/servicios-voz.
+
+1. TtsService lee un texto en español con la velocidad del perfil. En la web la velocidad normal es 1,0 y en el móvil 0,5.
+2. VozService escucha por el micrófono y devuelve el texto.
+3. Prueba los dos en el móvil y en Chrome, porque no funcionan igual.
+
+Terminada cuando: El móvil dice una frase y escribe lo que oye.
 
 ### Tarea 3 de Aleix: Tableros y agenda de ejemplo con un botón
 

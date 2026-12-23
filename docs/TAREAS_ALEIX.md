@@ -1,6 +1,6 @@
 # Mis tareas, Aleix
 
-Aleix, aquí está todo lo que tienes que hacer, en orden y explicado paso a paso. Tu parte de Nakama es esta: ajustes, notas, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase.
+Aleix, aquí está todo lo que tienes que hacer, en orden y explicado paso a paso. Tu parte de Nakama es esta: ajustes, notas con sus datos, servicios de voz, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase.
 
 ## Antes de empezar
 
@@ -9,7 +9,7 @@ Aleix, aquí está todo lo que tienes que hacer, en orden y explicado paso a pas
 3. Lee la Guía de usuario, para saber cómo tiene que funcionar la app terminada.
 4. Mira en Arquitectura cómo se organizan las carpetas y los datos.
 
-El repositorio Julen301/nakama-app empieza vacío y cada uno programa su parte. En el repositorio Julen301/veu, de cuando la app se llamaba VEU, la rama version-completa tiene una versión de referencia para resolver dudas. No la copies sin más: tendrás que explicar tu código al jurado.
+El repositorio Julen301/nakama-app empieza vacío y cada uno programa su parte. Para resolver dudas tienes el código de consulta de tu parte en el Drive, en tu carpeta de 11 Equipo. No lo copies sin más: tendrás que explicar tu código al jurado.
 
 Tus pull requests los revisa Evi y tú revisas los de Manel.
 
@@ -21,6 +21,8 @@ Tus pull requests los revisa Evi y tú revisas los de Manel.
 - lib/features/ayuda
 - lib/features/juegos/frase
 - lib/core/services/datos_ejemplo.dart y lib/core/utils/frases.dart
+- lib/models/nota.dart y lib/repositories/nota_repository.dart
+- lib/core/services/tts_service.dart y lib/core/services/voz_service.dart
 - test
 
 Si necesitas cambiar algo fuera de esta lista, avisa antes a su dueño.
@@ -33,18 +35,20 @@ Si necesitas cambiar algo fuera de esta lista, avisa antes a su dueño.
 | 2 | Notas entre cuidadores, con borrado de las propias | 4-6 |
 | 3 | Tableros y agenda de ejemplo con un botón | 5-6 |
 | 4 | Estudio de mercado de cinco apps de CAA y modelo Canvas | 1-6 |
-| 5 | Hablar en pictogramas | 7-12 |
-| 6 | Ayudante: los temas y el buscador de respuestas | 7-12 |
-| 7 | Ayudante: pantalla de chat y visita guiada | 7-12 |
-| 8 | Revisar los pull requests de Manel | 7-12 |
-| 9 | Quince pruebas automáticas de la lógica | 13-18 |
-| 10 | Juego Haz la frase | 13-18 |
-| 11 | Diez casos de prueba de sus pantallas, TalkBack y corregir los errores | 13-18 |
-| 12 | Enseñar Nakama a una asociación o centro | 13-18 |
-| 13 | Memoria: ODS, mercado, pruebas, licencias y capítulo de voz y ayudante | 19-24 |
-| 14 | Manual de usuario: voz, notas, ajustes, ayudante y preguntas frecuentes | 19-24 |
-| 15 | Diapositivas de la presentación con las partes de todos | 19-24 |
-| 16 | Ensayar su parte de la demo | 23-24 |
+| 5 | Modelo y repositorio de notas | 3-4 |
+| 6 | Servicios de voz: leer y escuchar | 3-4 |
+| 7 | Hablar en pictogramas | 7-12 |
+| 8 | Ayudante: los temas y el buscador de respuestas | 7-12 |
+| 9 | Ayudante: pantalla de chat y visita guiada | 7-12 |
+| 10 | Revisar los pull requests de Manel | 7-12 |
+| 11 | Quince pruebas automáticas de la lógica | 13-18 |
+| 12 | Juego Haz la frase | 13-18 |
+| 13 | Diez casos de prueba de sus pantallas, TalkBack y corregir los errores | 13-18 |
+| 14 | Enseñar Nakama a una asociación o centro | 13-18 |
+| 15 | Memoria: ODS, mercado, pruebas, licencias y capítulo de voz y ayudante | 19-24 |
+| 16 | Manual de usuario: voz, notas, ajustes, ayudante y preguntas frecuentes | 19-24 |
+| 17 | Diapositivas de la presentación con las partes de todos | 19-24 |
+| 18 | Ensayar su parte de la demo | 23-24 |
 
 ## Bloque 1, días 1 a 6, la base
 
@@ -60,7 +64,7 @@ Terminada cuando: El cambio se guarda y se ve en el otro móvil.
 
 ### Tarea 2. Notas entre cuidadores, con borrado de las propias
 
-Rama: feature/aleix/ajustes-notas. Va en lib/features/notas. Usa el repositorio de notas de Julen, listo el día 4.
+Rama: feature/aleix/ajustes-notas. Va en lib/features/notas. Usa tu modelo y tu repositorio de notas, así que haz antes la tarea 5.
 
 1. Haz una lista con aspecto de chat, con las tuyas a la derecha.
 2. Cada nota lleva el nombre, el día y la hora.
@@ -70,7 +74,7 @@ Terminada cuando: Una nota escrita en un móvil aparece en el otro.
 
 ### Tarea 3. Tableros y agenda de ejemplo con un botón
 
-Rama: feature/aleix/ejemplos. Va en lib/core/services. Usa el servicio de ARASAAC de Julen.
+Rama: feature/aleix/ejemplos. Va en lib/core/services. Usa el servicio de ARASAAC y el repositorio de tableros de Manel, y el repositorio de agenda de Evi.
 
 1. Prepara tres tableros: Básico, Comida y Cómo estoy.
 2. Añade una agenda de siete pasos para hoy.
@@ -88,9 +92,29 @@ Rama: docs/aleix/negocio-y-pruebas. Los datos salen de la web o la tienda de cad
 
 Terminada cuando: Documento relleno en 06 Negocio y Emprèn.
 
+### Tarea 5. Modelo y repositorio de notas
+
+Rama: feature/aleix/datos-notas. Van en lib/models/nota.dart y lib/repositories/nota_repository.dart. Los campos están en docs/ARQUITECTURA.md.
+
+1. Crea la clase Nota con sus campos, el método fromMap para leer y toMap para guardar.
+2. NotaRepository lee las notas en tiempo real, añade una y borra las propias.
+3. Pruébalo mirando en la consola de Firebase que la nota aparece.
+
+Terminada cuando: Una nota se guarda y se lee en Firestore.
+
+### Tarea 6. Servicios de voz: leer y escuchar
+
+Rama: feature/aleix/servicios-voz. Van en lib/core/services/tts_service.dart y lib/core/services/voz_service.dart. Usan flutter_tts y speech_to_text. Evi y Manel también los necesitan.
+
+1. TtsService lee un texto en español con la velocidad del perfil. En la web la velocidad normal es 1,0 y en el móvil 0,5.
+2. VozService escucha por el micrófono y devuelve el texto.
+3. Prueba los dos en el móvil y en Chrome, porque no funcionan igual.
+
+Terminada cuando: El móvil dice una frase y escribe lo que oye.
+
 ## Bloque 2, días 7 a 12, la comunicación
 
-### Tarea 5. Hablar en pictogramas
+### Tarea 7. Hablar en pictogramas
 
 Rama: feature/aleix/voz. Va en lib/features/voz. La limpieza de la frase va en lib/core/utils.
 
@@ -101,7 +125,7 @@ Rama: feature/aleix/voz. Va en lib/features/voz. La limpieza de la frase va en l
 
 Terminada cuando: Se dice una frase y aparece en dibujos, y se puede corregir a mano.
 
-### Tarea 6. Ayudante: los temas y el buscador de respuestas
+### Tarea 8. Ayudante: los temas y el buscador de respuestas
 
 Rama: feature/aleix/ayudante. Va en lib/features/ayuda. No contesta preguntas de salud.
 
@@ -112,7 +136,7 @@ Rama: feature/aleix/ayudante. Va en lib/features/ayuda. No contesta preguntas de
 
 Terminada cuando: Responde a las preguntas de la lista y dice que no lo sabe cuando no lo sabe.
 
-### Tarea 7. Ayudante: pantalla de chat y visita guiada
+### Tarea 9. Ayudante: pantalla de chat y visita guiada
 
 Rama: feature/aleix/ayudante. Va en lib/features/ayuda.
 
@@ -122,7 +146,7 @@ Rama: feature/aleix/ayudante. Va en lib/features/ayuda.
 
 Terminada cuando: La visita recorre la app y los botones llevan a cada pantalla.
 
-### Tarea 8. Revisar los pull requests de Manel
+### Tarea 10. Revisar los pull requests de Manel
 
 Descarga su rama y pruébala, no mires solo el código.
 
@@ -133,7 +157,7 @@ Terminada cuando: Probados y contestados en menos de 48 horas.
 
 ## Bloque 3, días 13 a 18, juegos, panel y pruebas
 
-### Tarea 9. Quince pruebas automáticas de la lógica
+### Tarea 11. Quince pruebas automáticas de la lógica
 
 Rama: test/aleix/automaticas. Van en test. Prueba sugerencias, juegos, ayudante, fechas y modelos.
 
@@ -143,7 +167,7 @@ Rama: test/aleix/automaticas. Van en test. Prueba sugerencias, juegos, ayudante,
 
 Terminada cuando: flutter test pasa entero.
 
-### Tarea 10. Juego Haz la frase
+### Tarea 12. Juego Haz la frase
 
 Rama: feature/aleix/juego-frase. Va en lib/features/juegos. Al fallar no se quita nada.
 
@@ -153,7 +177,7 @@ Rama: feature/aleix/juego-frase. Va en lib/features/juegos. Al fallar no se quit
 
 Terminada cuando: Se juega entero con las frases de la persona.
 
-### Tarea 11. Diez casos de prueba de sus pantallas, TalkBack y corregir los errores
+### Tarea 13. Diez casos de prueba de sus pantallas, TalkBack y corregir los errores
 
 Rama: test/aleix/pruebas. Se prueban en Android y en web.
 
@@ -163,7 +187,7 @@ Rama: test/aleix/pruebas. Se prueban en Android y en web.
 
 Terminada cuando: Resultados y capturas en 05 Pruebas.
 
-### Tarea 12. Enseñar Nakama a una asociación o centro
+### Tarea 14. Enseñar Nakama a una asociación o centro
 
 Pide permiso antes de copiar sus palabras.
 
@@ -175,7 +199,7 @@ Terminada cuando: Opinión escrita en 06 Negocio y Emprèn.
 
 ## Bloque 4, días 19 a 24, documentación y presentación
 
-### Tarea 13. Memoria: ODS, mercado, pruebas, licencias y capítulo de voz y ayudante
+### Tarea 15. Memoria: ODS, mercado, pruebas, licencias y capítulo de voz y ayudante
 
 Rama: docs/aleix/memoria. Explica también por qué lo has hecho así.
 
@@ -184,7 +208,7 @@ Rama: docs/aleix/memoria. Explica también por qué lo has hecho así.
 
 Terminada cuando: Capítulos en 07 Documentación.
 
-### Tarea 14. Manual de usuario: voz, notas, ajustes, ayudante y preguntas frecuentes
+### Tarea 16. Manual de usuario: voz, notas, ajustes, ayudante y preguntas frecuentes
 
 Una captura en cada paso.
 
@@ -194,7 +218,7 @@ Una captura en cada paso.
 
 Terminada cuando: Capítulos con capturas en 07 Documentación.
 
-### Tarea 15. Diapositivas de la presentación con las partes de todos
+### Tarea 17. Diapositivas de la presentación con las partes de todos
 
 Problema, solución, demo, ODS, equipo y próximos pasos.
 
@@ -204,7 +228,7 @@ Problema, solución, demo, ODS, equipo y próximos pasos.
 
 Terminada cuando: Diapositivas en 08 Presentación.
 
-### Tarea 16. Ensayar su parte de la demo
+### Tarea 18. Ensayar su parte de la demo
 
 Explica tu código sin leerlo.
 

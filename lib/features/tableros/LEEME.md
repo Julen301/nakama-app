@@ -19,7 +19,7 @@ tablero_repository.dart, foto_repository.dart y el buscador de pictogramas.
 
 ## Cómo hacerlo
 
-### Tarea 7 de Manel: Tableros: crear, ordenar, borrar y editar, con pictogramas y fotos
+### Tarea 9 de Manel: Tableros: crear, ordenar, borrar y editar, con pictogramas y fotos
 
 Días 7-12. Rama: feature/manel/tableros.
 

@@ -2,7 +2,7 @@
 
 Este documento reparte toda la app de Nakama entre los cuatro. El repositorio Julen301/nakama-app empieza vacío: solo tiene las carpetas, las normas y la configuración. Cada uno programa su parte desde cero en su rama.
 
-En el repositorio antiguo, Julen301/veu, de cuando la app se llamaba VEU, la rama version-completa tiene una versión de referencia de toda la app. Sirve para resolver dudas y ver cómo tiene que quedar. No se copia sin más: en la presentación cada uno explica su código, y eso solo sale bien si lo ha escrito y lo entiende.
+En el Drive, dentro de 11 Equipo, cada uno tiene el código de consulta de su parte. Sirve para resolver dudas y ver cómo tiene que quedar. No se copia sin más: en la presentación cada uno explica su código, y eso solo sale bien si lo ha escrito y lo entiende.
 
 El estado de cada tarea se apunta en la hoja Seguimiento de tareas Nakama, en esta misma carpeta. El detalle de cada uno está en su documento Mis tareas, en 11 Equipo.
 
@@ -10,25 +10,52 @@ El estado de cada tarea se apunta en la hoja Seguimiento de tareas Nakama, en es
 
 | Persona | Su parte de la app |
 | --- | --- |
-| Julen | Firebase, modelos, repositorios, servicios, sugerencias, cuentas, modo sin conexión y publicación |
-| Evi | Inicio, menú del perfil, agenda, cómo me siento, panel y el juego Parejas |
-| Manel | Tema y componentes, entrada y registro, comunicar, tableros y el juego Encuentra |
-| Aleix | Ajustes, notas, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase |
+| Julen | Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación |
+| Evi | Inicio, menú del perfil, agenda y emociones con sus datos, mensajes y fechas, panel, menú de juegos y el juego Parejas |
+| Manel | Tema y componentes, entrada y registro, servicio de ARASAAC, comunicar, tableros con sus datos y el juego Encuentra |
+| Aleix | Ajustes, notas con sus datos, servicios de voz, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase |
 
-Evi, Manel y Aleix tienen la misma carga: 16 tareas cada uno, 4 por bloque y del mismo tipo. Los tres programan pantallas, hacen un juego, escriben un documento, prueban, enseñan la app a alguien de fuera y preparan una pieza de la presentación. Julen hace la base técnica que necesitan los demás.
+Evi, Manel y Aleix programan pantallas, hacen un juego, escriben un documento, prueban, enseñan la app a alguien de fuera y preparan una pieza de la presentación. Los tres tienen 18 tareas y Julen, 15. El 23 de diciembre se repartieron mejor los archivos: Julen pasó diez a los demás y Manel pasó cuatro a Evi.
+
+## Archivos que cambian de responsable
+
+| Archivo | Antes | Ahora |
+| --- | --- | --- |
+| lib/models/nota.dart | Julen | Aleix |
+| lib/repositories/nota_repository.dart | Julen | Aleix |
+| lib/core/services/tts_service.dart | Julen | Aleix |
+| lib/core/services/voz_service.dart | Julen | Aleix |
+| lib/core/services/arasaac_service.dart | Julen | Manel |
+| lib/repositories/tablero_repository.dart | Julen | Manel |
+| lib/repositories/foto_repository.dart | Julen | Manel |
+| lib/models/agenda.dart | Julen | Evi |
+| lib/models/emocion.dart | Julen | Evi |
+| lib/features/juegos/menu/juegos_page.dart | Manel | Evi |
+| lib/features/juegos/menu/piezas_juego.dart | Manel | Evi |
+| lib/features/juegos/menu/logica_juegos.dart | Manel | Evi |
+| lib/core/utils/fechas.dart | Julen | Evi |
+| lib/widgets/estados.dart | Manel | Evi |
+
+Lo que ya está hecho sigue a nombre de quien lo hizo. El proyecto de Firebase y sus reglas son de Julen.
 
 ## Qué tiene que estar listo antes
 
-Estas cuatro entregas desbloquean al resto, así que no se pueden retrasar.
+Estas entregas desbloquean al resto, así que no se pueden retrasar.
 
 | Día | Quién | Qué entrega | Para quién |
 | --- | --- | --- | --- |
 | 2 | Julen | Constantes y modelos | Todos |
+| 3 | Evi | Modelos de agenda y de emociones | Aleix |
+| 3 | Evi | Mensajes de vacío, carga y error, y fechas | Todos |
 | 3 | Manel | Tema y colores | Todos |
 | 3 | Julen | Router con pantallas provisionales | Todos |
-| 4 | Julen | Repositorios y servicios | Todos |
+| 4 | Julen | Repositorios de cuentas, perfiles y registros | Todos |
+| 4 | Manel | Servicio de ARASAAC | Aleix |
+| 4 | Aleix | Servicios de voz | Evi y Manel |
+| 5 | Manel | Repositorios de tableros y fotos | Aleix |
+| 14 | Evi | Piezas comunes de los juegos | Manel y Aleix |
 
-Hasta el día 4, Evi avanza con sus repositorios y los requisitos, Manel con el tema y el logo, y Aleix con el estudio de mercado.
+Hasta el día 4, Evi avanza con sus modelos, sus repositorios y los requisitos, Manel con el tema y el servicio de ARASAAC, y Aleix con los servicios de voz y el estudio de mercado.
 
 ## Bloque 1, días 1 a 6, la base
 
@@ -36,23 +63,27 @@ Hasta el día 4, Evi avanza con sus repositorios y los requisitos, Manel con el 
 | --- | --- | --- |
 | Julen | Crear el proyecto VEU-DAM de Firebase y publicar las reglas v2 | Proyecto creado y reglas activas |
 | Julen | Crear las carpetas de Android y web en nakama-app y conectar Firebase | La app vacía arranca en el emulador |
-| Julen | Constantes y modelos: usuario, perfil, pictograma, tablero, agenda, emoción, registro y nota | Los modelos se convierten desde y hacia Firestore |
+| Julen | Constantes y modelos: usuario, perfil, pictograma, tablero y registro | Los modelos se convierten desde y hacia Firestore |
 | Julen | Router con todas las rutas y pantallas provisionales | Se llega a todas las pantallas, aunque estén vacías |
-| Julen | Repositorios de cuentas, perfiles con invitaciones, tableros, fotos, registros y notas | Dos cuentas comparten un perfil y una tercera sin código no lo ve |
-| Julen | Servicios de ARASAAC y de voz (leer y escuchar) | Buscar agua devuelve pictogramas y el móvil dice una frase |
+| Julen | Repositorios de cuentas, perfiles con invitaciones y registros | Dos cuentas comparten un perfil y una tercera sin código no lo ve |
 | Julen | Dar acceso a Evi, Manel y Aleix a GitHub, Firebase y Drive | Los tres entran en los tres sitios |
-| Evi | Repositorios de agenda y de emociones | Se guarda y se lee una agenda y una emoción en Firestore |
+| Evi | Modelos y repositorios de agenda y de emociones | Se guarda y se lee una agenda y una emoción en Firestore |
 | Evi | Pantalla de inicio | Se ven los perfiles, se crea uno y se entra en otro con un código |
 | Evi | Menú del perfil con un botón de color por función e invitar con código | Desde el menú se llega a todas las pantallas |
 | Evi | Requisitos de la app y diagrama de casos de uso | Documento en 07 Documentación |
+| Evi | Mensajes de vacío, carga y error, y funciones de fechas | Los demás los usan en sus pantallas |
 | Manel | Tema, colores y fondo de la app | Tema en develop el día 3 |
-| Manel | Componentes comunes: tarjeta de pictograma, buscador, diálogos y mensajes de vacío, carga y error | Los demás los usan en sus pantallas |
+| Manel | Componentes comunes: tarjeta de pictograma, buscador, botón grande y diálogos | Los demás los usan en sus pantallas |
 | Manel | Pantallas de entrada y de registro | Se crea una cuenta y se entra con ella |
 | Manel | Logo, paleta con contraste comprobado y pantallas principales en Figma | Figma compartido y capturas en 03 Diseño |
+| Manel | Servicio de ARASAAC | Buscar agua devuelve pictogramas |
+| Manel | Repositorios de tableros y de fotos | Un tablero y una foto se guardan y se leen en Firestore |
 | Aleix | Ajustes: tamaño, velocidad de la voz y alto contraste | El cambio se guarda y se ve en el otro móvil |
 | Aleix | Notas entre cuidadores, con borrado de las propias | Una nota escrita en un móvil aparece en el otro |
 | Aleix | Tableros y agenda de ejemplo con un botón | Un perfil nuevo queda listo para usar en unos segundos |
 | Aleix | Estudio de mercado de cinco apps de CAA y modelo Canvas | Documento relleno en 06 Negocio y Emprèn |
+| Aleix | Modelo y repositorio de notas | Una nota se guarda y se lee en Firestore |
+| Aleix | Servicios de voz: leer y escuchar | El móvil dice una frase y escribe lo que oye |
 
 ## Bloque 2, días 7 a 12, la comunicación
 
@@ -83,11 +114,12 @@ Hasta el día 4, Evi avanza con sus repositorios y los requisitos, Manel con el 
 | Julen | Probar las reglas con una cuenta ajena | Sin código no se ve nada de un perfil ajeno |
 | Julen | Juntar develop con main y crear la versión v0.9 | Etiqueta v0.9 en GitHub |
 | Evi | Panel: frases por día, palabras más usadas y estado de ánimo | Las gráficas se ven bien en móvil y ordenador |
+| Evi | Menú de Juegos y piezas comunes de los juegos | Los tres juegos se abren desde el menú |
 | Evi | Juego Parejas, con tres niveles | Se juega entero con los pictogramas del perfil |
 | Evi | Diez casos de prueba de sus pantallas, TalkBack y corregir los errores | Resultados y capturas en 05 Pruebas |
 | Evi | Enseñar Nakama a un logopeda o profesor | Opinión escrita en 06 Negocio y Emprèn |
 | Manel | Logo e icono definitivos y pantalla Acerca de Nakama con los créditos | El icono de Nakama sale en el móvil |
-| Manel | Menú de Juegos y juego Encuentra | Se juega entero con los pictogramas del perfil |
+| Manel | Juego Encuentra | Se juega entero con los pictogramas del perfil |
 | Manel | Diez casos de prueba de sus pantallas, TalkBack y corregir los errores | Resultados y capturas en 05 Pruebas |
 | Manel | Enseñar Nakama a una familia | Opinión escrita en 06 Negocio y Emprèn |
 | Aleix | Quince pruebas automáticas de la lógica | flutter test pasa entero |

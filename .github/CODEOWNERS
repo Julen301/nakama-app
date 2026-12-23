@@ -17,7 +17,7 @@
 /lib/features/tableros/                         @usuario-manel
 /lib/features/agenda/                           @usuario-evi
 /lib/features/emociones/                        @usuario-evi
-/lib/features/juegos/menu/                      @usuario-manel
+/lib/features/juegos/menu/                      @usuario-evi
 /lib/features/juegos/encuentra/                 @usuario-manel
 /lib/features/juegos/parejas/                   @usuario-evi
 /lib/features/juegos/frase/                     @usuario-aleix
@@ -32,3 +32,14 @@
 /lib/repositories/agenda_repository.dart        @usuario-evi
 /lib/repositories/emocion_repository.dart       @usuario-evi
 /firestore.rules                                @usuario-julen
+/lib/models/nota.dart                           @usuario-aleix
+/lib/models/agenda.dart                         @usuario-evi
+/lib/models/emocion.dart                        @usuario-evi
+/lib/repositories/nota_repository.dart          @usuario-aleix
+/lib/repositories/tablero_repository.dart       @usuario-manel
+/lib/repositories/foto_repository.dart          @usuario-manel
+/lib/core/services/tts_service.dart             @usuario-aleix
+/lib/core/services/voz_service.dart             @usuario-aleix
+/lib/core/services/arasaac_service.dart         @usuario-manel
+/lib/core/utils/fechas.dart                     @usuario-evi
+/lib/widgets/estados.dart                       @usuario-evi

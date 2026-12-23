@@ -18,7 +18,7 @@ emocion_repository.dart.
 
 ## Cómo hacerlo
 
-### Tarea 7 de Evi: Cómo me siento: seis emociones, nota opcional e historial de la semana
+### Tarea 8 de Evi: Cómo me siento: seis emociones, nota opcional e historial de la semana
 
 Días 7-12. Rama: feature/evi/emociones.
 

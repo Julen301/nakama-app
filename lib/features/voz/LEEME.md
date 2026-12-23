@@ -18,7 +18,7 @@ voz_service.dart, arasaac_service.dart y frases.dart.
 
 ## Cómo hacerlo
 
-### Tarea 5 de Aleix: Hablar en pictogramas
+### Tarea 7 de Aleix: Hablar en pictogramas
 
 Días 7-12. Rama: feature/aleix/voz.
 

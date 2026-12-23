@@ -1,6 +1,6 @@
 # Menú de juegos
 
-Responsable: Manel. Revisa: Aleix.
+Responsable: Evi. Revisa: Manel.
 
 Deja elegir entre los tres juegos. Aquí van también las piezas que comparten, para no hacerlas tres veces.
 
@@ -16,19 +16,19 @@ Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Qué necesita
 
-Los tableros del perfil. Los tres juegos esperan a estas piezas: van primero, el día 13.
+Los tableros del perfil. Los tres juegos esperan a estas piezas: van primero, los días 13 y 14.
 
 ## Cómo hacerlo
 
-### Tarea 10 de Manel: Menú de Juegos y juego Encuentra
+### Tarea 11 de Evi: Menú de Juegos y piezas comunes de los juegos
 
-Días 13-18. Rama: feature/manel/juego-encuentra.
+Días 13-14. Rama: feature/evi/menu-juegos.
 
-1. El menú tiene una tarjeta por juego.
-2. Nakama dice una palabra y se toca su dibujo. Empieza con dos opciones y sube hasta cuatro.
-3. Con cinco aciertos sale la pantalla final. Prepara las piezas comunes para los otros dos juegos.
+1. Usa los pictogramas de los tableros del perfil.
+2. Pon tres niveles: tres, cuatro y seis parejas.
+3. Al girar una carta se dice su palabra. Si no son iguales, se tapan solas.
 
-Terminada cuando: Se juega entero con los pictogramas del perfil.
+Terminada cuando: Los tres juegos se abren desde el menú.
 
 ## Cómo se prueba
 

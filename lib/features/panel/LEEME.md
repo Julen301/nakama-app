@@ -18,7 +18,7 @@ registro_repository.dart, emocion_repository.dart y el paquete fl_chart.
 
 ## Cómo hacerlo
 
-### Tarea 9 de Evi: Panel: frases por día, palabras más usadas y estado de ánimo
+### Tarea 10 de Evi: Panel: frases por día, palabras más usadas y estado de ánimo
 
 Días 13-18. Rama: feature/evi/panel.
 

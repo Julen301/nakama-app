@@ -18,7 +18,7 @@ Los tableros, el servicio de voz, prediccion.dart y registro_repository.dart.
 
 ## Cómo hacerlo
 
-### Tarea 5 de Manel: Comunicar: tablero, barra de frase, hablar y borrar
+### Tarea 7 de Manel: Comunicar: tablero, barra de frase, hablar y borrar
 
 Días 7-12. Rama: feature/manel/comunicador.
 
@@ -29,7 +29,7 @@ Días 7-12. Rama: feature/manel/comunicador.
 
 Terminada cuando: Se forma una frase y se oye.
 
-### Tarea 6 de Manel: Comunicar: barra de sugerencias y botones Sí, No, Ayuda y Para
+### Tarea 8 de Manel: Comunicar: barra de sugerencias y botones Sí, No, Ayuda y Para
 
 Días 7-12. Rama: feature/manel/comunicador.
 
