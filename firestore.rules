@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Reglas de seguridad de Nakama · v2 (dueño: Julen)
+// Reglas de seguridad de Nakama, versión 2
 service cloud.firestore {
   match /databases/{database}/documents {
 

@@ -1,10 +1,8 @@
 # Juego Haz la frase
 
-Responsable: Aleix. Revisa: Evi.
+Aleix
 
 Nakama dice una frase y hay que tocar los dibujos en orden.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ Las piezas de lib/features/juegos/menu, la voz y registro_repository.dart.
 
 ## Cómo hacerlo
 
-### Tarea 12 de Aleix: Juego Haz la frase
+### Juego Haz la frase
 
 Días 13-18. Rama: feature/aleix/juego-frase.
 

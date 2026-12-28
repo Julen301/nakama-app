@@ -1,10 +1,8 @@
 # Componentes comunes
 
-Responsable: Manel. Revisa: Aleix.
+Manel
 
 Piezas que se repiten en muchas pantallas. Antes de crear un botón nuevo, mirad si ya está aquí.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -15,7 +13,7 @@ Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 | picto_card.dart | Tarjeta con dibujo y texto |
 | buscador_pictogramas.dart | Buscar un dibujo en ARASAAC |
 | dialogos.dart | Avisos y confirmaciones |
-| estados.dart | De Evi. Mensajes de vacío, de carga y de error |
+| estados.dart | Evi. Mensajes de vacío, de carga y de error |
 
 ## Qué necesita
 
@@ -23,7 +21,7 @@ El tema y el servicio de ARASAAC.
 
 ## Cómo hacerlo
 
-### Tarea 2 de Manel: Componentes comunes: tarjeta de pictograma, buscador, botón grande y diálogos
+### Componentes comunes: tarjeta de pictograma, buscador, botón grande y diálogos
 
 Días 3-6. Rama: feature/manel/identidad-visual.
 
@@ -33,7 +31,7 @@ Días 3-6. Rama: feature/manel/identidad-visual.
 
 Terminada cuando: Los demás los usan en sus pantallas.
 
-### Tarea 5 de Evi: Mensajes de vacío, carga y error, y funciones de fechas
+### Mensajes de vacío, carga y error, y funciones de fechas
 
 Días 1-3. Rama: feature/evi/base.
 

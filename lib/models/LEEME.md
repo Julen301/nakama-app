@@ -1,10 +1,8 @@
 # Modelos
 
-Responsable: Julen. Revisa: una persona distinta en cada bloque: Evi, Manel y Aleix.
+Julen
 
 La forma que tienen los datos. Cada modelo sabe leerse de Firestore y volver a guardarse.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -14,10 +12,10 @@ Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 | perfil.dart | La persona que se comunica, sus cuidadores y sus ajustes |
 | pictograma.dart | Un dibujo de ARASAAC o una foto propia |
 | tablero.dart | Un grupo de dibujos |
-| agenda.dart | De Evi. Los pasos de un día |
-| emocion.dart | De Evi. Un registro de ánimo |
+| agenda.dart | Evi. Los pasos de un día |
+| emocion.dart | Evi. Un registro de ánimo |
 | registro_uso.dart | Una frase dicha |
-| nota.dart | De Aleix. Un mensaje entre cuidadores |
+| nota.dart | Aleix. Un mensaje entre cuidadores |
 
 ## Qué necesita
 
@@ -25,7 +23,7 @@ Nada. Los campos exactos están en docs/ARQUITECTURA.md.
 
 ## Cómo hacerlo
 
-### Tarea 3 de Julen: Constantes y modelos: usuario, perfil, pictograma, tablero y registro
+### Constantes y modelos: usuario, perfil, pictograma, tablero y registro
 
 Días 2. Rama: feature/julen/setup.
 
@@ -36,7 +34,7 @@ Días 2. Rama: feature/julen/setup.
 
 Terminada cuando: Los modelos se convierten desde y hacia Firestore.
 
-### Tarea 1 de Evi: Modelos y repositorios de agenda y de emociones
+### Modelos y repositorios de agenda y de emociones
 
 Días 1-6. Rama: feature/evi/modelos-agenda.
 
@@ -47,7 +45,7 @@ Días 1-6. Rama: feature/evi/modelos-agenda.
 
 Terminada cuando: Se guarda y se lee una agenda y una emoción en Firestore.
 
-### Tarea 5 de Aleix: Modelo y repositorio de notas
+### Modelo y repositorio de notas
 
 Días 3-4. Rama: feature/aleix/datos-notas.
 

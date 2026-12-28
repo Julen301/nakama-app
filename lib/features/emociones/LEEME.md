@@ -1,10 +1,8 @@
 # Cómo me siento
 
-Responsable: Evi. Revisa: Manel.
+Evi
 
 Seis caras para decir el estado de ánimo, con una nota si hace falta.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ emocion_repository.dart.
 
 ## Cómo hacerlo
 
-### Tarea 8 de Evi: Cómo me siento: seis emociones, nota opcional e historial de la semana
+### Cómo me siento: seis emociones, nota opcional e historial de la semana
 
 Días 7-12. Rama: feature/evi/emociones.
 

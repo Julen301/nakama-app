@@ -1,10 +1,8 @@
 # Juego Parejas
 
-Responsable: Evi. Revisa: Manel.
+Evi
 
 Hay que encontrar los dos dibujos iguales. Tiene tres niveles.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ Las piezas de lib/features/juegos/menu.
 
 ## Cómo hacerlo
 
-### Tarea 12 de Evi: Juego Parejas, con tres niveles
+### Juego Parejas, con tres niveles
 
 Días 13-18. Rama: feature/evi/juego-parejas.
 

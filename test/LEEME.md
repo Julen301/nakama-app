@@ -1,10 +1,8 @@
 # Pruebas automáticas
 
-Responsable: Aleix. Revisa: Evi.
+Aleix
 
 Comprueban solas que la lógica funciona. Se ejecutan con flutter test antes de cada pull request.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -23,7 +21,7 @@ Solo la lógica. No necesitan móvil ni internet.
 
 ## Cómo hacerlo
 
-### Tarea 11 de Aleix: Quince pruebas automáticas de la lógica
+### Quince pruebas automáticas de la lógica
 
 Días 13-18. Rama: test/aleix/automaticas.
 

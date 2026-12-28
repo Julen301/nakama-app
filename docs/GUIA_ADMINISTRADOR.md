@@ -1,6 +1,6 @@
 # Guía de administrador
 
-Esta guía es para quien mantiene Nakama por dentro: ahora, Julen. Explica cómo gestionar Firebase, ayudar a los usuarios con problemas, publicar versiones y reaccionar si algo falla. No es para familias ni profesionales, que tienen la Guía de usuario.
+Esta guía es para quien mantiene Nakama por dentro. Explica cómo gestionar Firebase, ayudar a los usuarios con problemas, publicar versiones y reaccionar si algo falla. No es para familias ni profesionales, que tienen la Guía de usuario.
 
 > **Importante.** desde aquí se ven y se borran datos de personas reales. Entra solo cuando haga falta, no hagas capturas con nombres y comprueba dos veces antes de borrar.
 
@@ -25,7 +25,7 @@ La consola está en console.firebase.google.com. El proyecto se llama VEU-DAM y 
 
 | Papel | Para quién |
 | --- | --- |
-| Propietario | Solo Julen |
+| Propietario | Julen |
 | Editor | Quien tenga que publicar o corregir datos |
 | Lector | Quien solo necesite mirar |
 

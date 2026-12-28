@@ -1,10 +1,8 @@
 # Tema
 
-Responsable: Manel. Revisa: Aleix.
+Manel
 
 Aquí se deciden los colores, las letras y la forma de los botones. Ninguna pantalla pone colores por su cuenta.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ Nada. Es lo primero que se entrega, el día 3.
 
 ## Cómo hacerlo
 
-### Tarea 1 de Manel: Tema, colores y fondo de la app
+### Tema, colores y fondo de la app
 
 Días 1-3. Rama: feature/manel/identidad-visual.
 
@@ -29,7 +27,7 @@ Días 1-3. Rama: feature/manel/identidad-visual.
 
 Terminada cuando: Tema en develop el día 3.
 
-### Tarea 4 de Manel: Logo, paleta con contraste comprobado y pantallas principales en Figma
+### Logo, paleta con contraste comprobado y pantallas principales en Figma
 
 Días 1-6. Rama: docs/manel/diseno.
 

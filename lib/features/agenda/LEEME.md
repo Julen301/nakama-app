@@ -1,10 +1,8 @@
 # Agenda
 
-Responsable: Evi. Revisa: Manel.
+Evi
 
 La rutina del día, con un dibujo y una hora en cada paso. Ayuda a saber qué viene después.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ agenda_repository.dart, el buscador de pictogramas y la voz.
 
 ## Cómo hacerlo
 
-### Tarea 6 de Evi: Agenda: añadir pasos con dibujo y hora, cambiar la hora y quitar
+### Agenda: añadir pasos con dibujo y hora, cambiar la hora y quitar
 
 Días 7-12. Rama: feature/evi/agenda.
 
@@ -28,7 +26,7 @@ Días 7-12. Rama: feature/evi/agenda.
 
 Terminada cuando: Se prepara la rutina de un día entero.
 
-### Tarea 7 de Evi: Agenda: destacar lo que toca, marcar como hecho y cambiar de día
+### Agenda: destacar lo que toca, marcar como hecho y cambiar de día
 
 Días 7-12. Rama: feature/evi/agenda.
 

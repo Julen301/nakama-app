@@ -1,20 +1,18 @@
 # Servicios
 
-Responsable: Julen. Revisa: una persona distinta en cada bloque: Evi, Manel y Aleix.
+Julen
 
 Aquí se habla con lo que está fuera de la app: Firebase, los pictogramas de ARASAAC y la voz.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
 | Archivo | Qué hace |
 | --- | --- |
 | firebase_providers.dart | Acceso a Auth y a Firestore |
-| arasaac_service.dart | De Manel. Busca pictogramas y da la dirección de cada imagen |
-| tts_service.dart | De Aleix. Lee en voz alta |
-| voz_service.dart | De Aleix. Escucha y devuelve texto |
-| datos_ejemplo.dart | De Aleix. Crea los tableros y la agenda de ejemplo |
+| arasaac_service.dart | Manel. Busca pictogramas y da la dirección de cada imagen |
+| tts_service.dart | Aleix. Lee en voz alta |
+| voz_service.dart | Aleix. Escucha y devuelve texto |
+| datos_ejemplo.dart | Aleix. Crea los tableros y la agenda de ejemplo |
 
 ## Qué necesita
 
@@ -22,7 +20,7 @@ Los paquetes http, flutter_tts y speech_to_text.
 
 ## Cómo hacerlo
 
-### Tarea 5 de Manel: Servicio de ARASAAC
+### Servicio de ARASAAC
 
 Días 3-4. Rama: feature/manel/servicio-arasaac.
 
@@ -33,7 +31,7 @@ Días 3-4. Rama: feature/manel/servicio-arasaac.
 
 Terminada cuando: Buscar agua devuelve pictogramas.
 
-### Tarea 6 de Aleix: Servicios de voz: leer y escuchar
+### Servicios de voz: leer y escuchar
 
 Días 3-4. Rama: feature/aleix/servicios-voz.
 
@@ -43,7 +41,7 @@ Días 3-4. Rama: feature/aleix/servicios-voz.
 
 Terminada cuando: El móvil dice una frase y escribe lo que oye.
 
-### Tarea 3 de Aleix: Tableros y agenda de ejemplo con un botón
+### Tableros y agenda de ejemplo con un botón
 
 Días 5-6. Rama: feature/aleix/ejemplos.
 

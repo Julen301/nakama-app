@@ -1,10 +1,8 @@
 # Notas
 
-Responsable: Aleix. Revisa: Evi.
+Aleix
 
 Mensajes entre las personas que cuidan el mismo perfil.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ nota_repository.dart.
 
 ## Cómo hacerlo
 
-### Tarea 2 de Aleix: Notas entre cuidadores, con borrado de las propias
+### Notas entre cuidadores, con borrado de las propias
 
 Días 4-6. Rama: feature/aleix/ajustes-notas.
 

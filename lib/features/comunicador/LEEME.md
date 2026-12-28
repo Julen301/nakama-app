@@ -1,10 +1,8 @@
 # Comunicar
 
-Responsable: Manel. Revisa: Aleix.
+Manel
 
 La pantalla más importante. La persona toca dibujos, forma una frase y Nakama la dice.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ Los tableros, el servicio de voz, prediccion.dart y registro_repository.dart.
 
 ## Cómo hacerlo
 
-### Tarea 7 de Manel: Comunicar: tablero, barra de frase, hablar y borrar
+### Comunicar: tablero, barra de frase, hablar y borrar
 
 Días 7-12. Rama: feature/manel/comunicador.
 
@@ -29,7 +27,7 @@ Días 7-12. Rama: feature/manel/comunicador.
 
 Terminada cuando: Se forma una frase y se oye.
 
-### Tarea 8 de Manel: Comunicar: barra de sugerencias y botones Sí, No, Ayuda y Para
+### Comunicar: barra de sugerencias y botones Sí, No, Ayuda y Para
 
 Días 7-12. Rama: feature/manel/comunicador.
 

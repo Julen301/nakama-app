@@ -1,6 +1,6 @@
-# Mis tareas, Aleix
+# Aleix
 
-Aleix, aquí está todo lo que tienes que hacer, en orden y explicado paso a paso. Tu parte de Nakama es esta: ajustes, notas con sus datos, servicios de voz, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase.
+Ajustes, notas con sus datos, servicios de voz, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase.
 
 ## Antes de empezar
 
@@ -25,7 +25,7 @@ Tus pull requests los revisa Evi y tú revisas los de Manel.
 - lib/core/services/tts_service.dart y lib/core/services/voz_service.dart
 - test
 
-Si necesitas cambiar algo fuera de esta lista, avisa antes a su dueño.
+Si necesitas cambiar algo fuera de esta lista, avisa antes por el grupo.
 
 ## Resumen de tus tareas
 

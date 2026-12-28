@@ -36,7 +36,7 @@ En la pantalla de Comunicar el color se queda en los bordes y en los botones. Lo
 
 ## Colores de partida
 
-Manel puede cambiarlos al cerrar la paleta. El texto de cada color es el que cumple el contraste.
+Pueden cambiar al cerrar la paleta. El texto de cada color es el que cumple el contraste.
 
 | Color | Código | Se usa en | Texto encima |
 | --- | --- | --- | --- |

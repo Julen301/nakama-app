@@ -1,6 +1,6 @@
-# Mis tareas, Julen
+# Julen
 
-Julen, aquí está todo lo que tienes que hacer, en orden y explicado paso a paso. Tu parte de Nakama es esta: Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación.
+Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación.
 
 ## Antes de empezar
 
@@ -21,7 +21,7 @@ Tu trabajo lo revisa una persona distinta en cada bloque: Evi, Manel y Aleix, po
 - lib/repositories/auth_repository.dart, lib/repositories/perfil_repository.dart y lib/repositories/registro_repository.dart
 - firestore.rules y pubspec.yaml
 
-Si necesitas cambiar algo fuera de esta lista, avisa antes a su dueño.
+Si necesitas cambiar algo fuera de esta lista, avisa antes por el grupo.
 
 ## Resumen de tus tareas
 
@@ -78,11 +78,11 @@ Terminada cuando: Los modelos se convierten desde y hacia Firestore.
 
 ### Tarea 4. Router con todas las rutas y pantallas provisionales
 
-Rama: feature/julen/setup. Va en lib/app/routes. Cada compañero sustituye después su pantalla provisional por la buena.
+Rama: feature/julen/setup. Va en lib/app/routes.
 
 1. Define una ruta por pantalla con go_router.
 2. Haz que sin sesión se vaya a la entrada y con sesión al inicio.
-3. Pon en cada ruta una pantalla provisional con su nombre y el de su responsable.
+3. Pon en cada ruta una pantalla provisional con su nombre.
 
 Terminada cuando: Se llega a todas las pantallas, aunque estén vacías.
 
@@ -110,7 +110,7 @@ Terminada cuando: Los tres entran en los tres sitios.
 
 ### Tarea 7. Lógica de las sugerencias que aprenden
 
-Rama: feature/julen/sugerencias. Va en lib/core/utils. Cuenta qué palabra sigue a cada otra y da más peso a lo dicho a la misma hora. Manel hace la parte que se ve.
+Rama: feature/julen/sugerencias. Va en lib/core/utils. Cuenta qué palabra sigue a cada otra y da más peso a lo dicho a la misma hora.
 
 1. Lee las últimas 200 frases del perfil.
 2. Cuenta qué palabra viene después de cada otra. Si coinciden las dos últimas palabras, pesa más.
