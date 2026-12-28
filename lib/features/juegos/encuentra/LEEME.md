@@ -1,10 +1,8 @@
 # Juego Encuentra
 
-Responsable: Manel. Revisa: Aleix.
+Manel
 
 Nakama dice una palabra y hay que tocar su dibujo.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ Las piezas de lib/features/juegos/menu y la voz.
 
 ## Cómo hacerlo
 
-### Tarea 12 de Manel: Juego Encuentra
+### Juego Encuentra
 
 Días 13-18. Rama: feature/manel/juego-encuentra.
 

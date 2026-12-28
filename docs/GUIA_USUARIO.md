@@ -32,7 +32,7 @@ Hay tres formas de usarla.
 
 La cuenta es de la persona adulta que cuida o acompaña, no de quien se comunica con Nakama.
 
-Captura: pantalla de registro. La pone Manel.
+Captura: pantalla de registro. Manel
 
 ### Crear el primer perfil
 
@@ -40,7 +40,7 @@ Captura: pantalla de registro. La pone Manel.
 2. Escribe el nombre de la persona que se va a comunicar.
 3. Se abre su menú, con un botón de color para cada función.
 
-Captura: menú del perfil. La pone Evi.
+Captura: menú del perfil. Evi
 
 ### Tenerlo listo en un minuto
 
@@ -68,7 +68,7 @@ Es la pantalla principal, la que usa la persona para hablar.
 
 > **Consejo.** al principio, usad Nakama vosotros también. Si la persona os ve tocar dibujos para hablarle, lo entenderá antes que con explicaciones.
 
-Captura: pantalla de Comunicar con una frase. La pone Manel.
+Captura: pantalla de Comunicar con una frase. Manel
 
 ## Hablar en pictogramas
 
@@ -80,7 +80,7 @@ Sirve para que la otra persona te entienda a ti.
 
 Funciona mejor en un sitio tranquilo. También puedes escribir la frase en lugar de decirla.
 
-Captura: una frase convertida. La pone Aleix.
+Captura: una frase convertida. Aleix
 
 ## Tableros
 
@@ -104,7 +104,7 @@ En el editor, toca el dibujo. Puedes cambiar su texto, moverlo antes o después,
 
 > **Consejo.** empieza con pocos dibujos, entre seis y doce, y no los cambies de sitio. Muchas personas recuerdan dónde está cada uno.
 
-Captura: editor de un tablero. La pone Manel.
+Captura: editor de un tablero. Manel
 
 ## Agenda
 
@@ -116,7 +116,7 @@ Enseña qué va a pasar hoy, en dibujos y con su hora.
 
 Durante el día, el paso que toca se ve más grande. Tócalo cuando esté hecho. Para cambiar una hora, toca la hora. Para quitar un paso, deslízalo hacia la izquierda. Con las flechas de arriba cambias de día.
 
-Captura: agenda de un día. La pone Evi.
+Captura: agenda de un día. Evi
 
 ## Cómo me siento
 
@@ -125,7 +125,7 @@ Captura: agenda de un día. La pone Evi.
 
 Debajo se ve lo guardado en los últimos siete días.
 
-Captura: las seis emociones. La pone Evi.
+Captura: las seis emociones. Evi
 
 ## Juegos
 
@@ -139,7 +139,7 @@ Los tres juegos usan los dibujos de sus propios tableros, así que jugando se ap
 
 Hacen falta al menos cuatro dibujos en los tableros.
 
-Captura: una partida de Encuentra. La pone Manel.
+Captura: una partida de Encuentra. Manel
 
 ## Compartir el perfil con otras personas
 

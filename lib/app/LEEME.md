@@ -1,10 +1,8 @@
 # Arranque de la app
 
-Responsable: Julen. Revisa: una persona distinta en cada bloque: Evi, Manel y Aleix.
+Julen
 
 Une todas las piezas: arranca Firebase, aplica el tema y decide qué pantalla se abre.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -20,7 +18,7 @@ El tema de Manel y los repositorios.
 
 ## Cómo hacerlo
 
-### Tarea 3 de Julen: Constantes y modelos: usuario, perfil, pictograma, tablero y registro
+### Constantes y modelos: usuario, perfil, pictograma, tablero y registro
 
 Días 2. Rama: feature/julen/setup.
 
@@ -31,13 +29,13 @@ Días 2. Rama: feature/julen/setup.
 
 Terminada cuando: Los modelos se convierten desde y hacia Firestore.
 
-### Tarea 4 de Julen: Router con todas las rutas y pantallas provisionales
+### Router con todas las rutas y pantallas provisionales
 
 Días 3. Rama: feature/julen/setup.
 
 1. Define una ruta por pantalla con go_router.
 2. Haz que sin sesión se vaya a la entrada y con sesión al inicio.
-3. Pon en cada ruta una pantalla provisional con su nombre y el de su responsable.
+3. Pon en cada ruta una pantalla provisional con su nombre.
 
 Terminada cuando: Se llega a todas las pantallas, aunque estén vacías.
 

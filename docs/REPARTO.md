@@ -6,43 +6,22 @@ En el Drive, dentro de 11 Equipo, cada uno tiene el código de consulta de su pa
 
 El estado de cada tarea se apunta en la hoja Seguimiento de tareas Nakama, en esta misma carpeta. El detalle de cada uno está en su documento Mis tareas, en 11 Equipo.
 
-## Qué parte hace cada uno
+## Partes
 
-| Persona | Su parte de la app |
+| Integrante | Parte |
 | --- | --- |
 | Julen | Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación |
 | Evi | Inicio, menú del perfil, agenda y emociones con sus datos, mensajes y fechas, panel, menú de juegos y el juego Parejas |
 | Manel | Tema y componentes, entrada y registro, servicio de ARASAAC, comunicar, tableros con sus datos y el juego Encuentra |
 | Aleix | Ajustes, notas con sus datos, servicios de voz, datos de ejemplo, hablar en pictogramas, ayudante y el juego Haz la frase |
 
-Evi, Manel y Aleix programan pantallas, hacen un juego, escriben un documento, prueban, enseñan la app a alguien de fuera y preparan una pieza de la presentación. Los tres tienen 18 tareas y Julen, 15. El 23 de diciembre se repartieron mejor los archivos: Julen pasó diez a los demás y Manel pasó cuatro a Evi.
-
-## Archivos que cambian de responsable
-
-| Archivo | Antes | Ahora |
-| --- | --- | --- |
-| lib/models/nota.dart | Julen | Aleix |
-| lib/repositories/nota_repository.dart | Julen | Aleix |
-| lib/core/services/tts_service.dart | Julen | Aleix |
-| lib/core/services/voz_service.dart | Julen | Aleix |
-| lib/core/services/arasaac_service.dart | Julen | Manel |
-| lib/repositories/tablero_repository.dart | Julen | Manel |
-| lib/repositories/foto_repository.dart | Julen | Manel |
-| lib/models/agenda.dart | Julen | Evi |
-| lib/models/emocion.dart | Julen | Evi |
-| lib/features/juegos/menu/juegos_page.dart | Manel | Evi |
-| lib/features/juegos/menu/piezas_juego.dart | Manel | Evi |
-| lib/features/juegos/menu/logica_juegos.dart | Manel | Evi |
-| lib/core/utils/fechas.dart | Julen | Evi |
-| lib/widgets/estados.dart | Manel | Evi |
-
-Lo que ya está hecho sigue a nombre de quien lo hizo. El proyecto de Firebase y sus reglas son de Julen.
+Evi, Manel y Aleix programan pantallas, hacen un juego, escriben un documento, prueban, enseñan la app a alguien de fuera y preparan una pieza de la presentación. Los tres tienen 18 tareas y Julen, 15.
 
 ## Qué tiene que estar listo antes
 
 Estas entregas desbloquean al resto, así que no se pueden retrasar.
 
-| Día | Quién | Qué entrega | Para quién |
+| Día | Integrante | Qué entrega | Para quién |
 | --- | --- | --- | --- |
 | 2 | Julen | Constantes y modelos | Todos |
 | 3 | Evi | Modelos de agenda y de emociones | Aleix |
@@ -59,7 +38,7 @@ Hasta el día 4, Evi avanza con sus modelos, sus repositorios y los requisitos, 
 
 ## Bloque 1, días 1 a 6, la base
 
-| Persona | Tarea | Terminada cuando |
+| Integrante | Tarea | Terminada cuando |
 | --- | --- | --- |
 | Julen | Crear el proyecto VEU-DAM de Firebase y publicar las reglas v2 | Proyecto creado y reglas activas |
 | Julen | Crear las carpetas de Android y web en nakama-app y conectar Firebase | La app vacía arranca en el emulador |
@@ -87,7 +66,7 @@ Hasta el día 4, Evi avanza con sus modelos, sus repositorios y los requisitos, 
 
 ## Bloque 2, días 7 a 12, la comunicación
 
-| Persona | Tarea | Terminada cuando |
+| Integrante | Tarea | Terminada cuando |
 | --- | --- | --- |
 | Julen | Lógica de las sugerencias que aprenden | Con frases guardadas, propone la palabra que suele venir después |
 | Julen | Recuperar la contraseña, borrar la cuenta y borrar o salir de un perfil | Las cuatro acciones funcionan y piden confirmación |
@@ -107,7 +86,7 @@ Hasta el día 4, Evi avanza con sus modelos, sus repositorios y los requisitos, 
 
 ## Bloque 3, días 13 a 18, juegos, panel y pruebas
 
-| Persona | Tarea | Terminada cuando |
+| Integrante | Tarea | Terminada cuando |
 | --- | --- | --- |
 | Julen | Modo sin conexión con aviso visible | En modo avión funciona lo ya cargado y aparece el aviso |
 | Julen | Versión web en Firebase Hosting y APK para los móviles | Enlace web y APK instalado en dos móviles |
@@ -129,7 +108,7 @@ Hasta el día 4, Evi avanza con sus modelos, sus repositorios y los requisitos, 
 
 ## Bloque 4, días 19 a 24, documentación y presentación
 
-| Persona | Tarea | Terminada cuando |
+| Integrante | Tarea | Terminada cuando |
 | --- | --- | --- |
 | Julen | Memoria: introducción, arquitectura, base de datos, seguridad y planificación real | Capítulos en 07 Documentación |
 | Julen | Versión v1.0 y coordinar los dos ensayos | Etiqueta v1.0 y dos ensayos hechos |
@@ -146,7 +125,7 @@ Hasta el día 4, Evi avanza con sus modelos, sus repositorios y los requisitos, 
 | Aleix | Diapositivas de la presentación con las partes de todos | Diapositivas en 08 Presentación |
 | Aleix | Ensayar su parte de la demo | Participa en los dos ensayos |
 
-## Quién revisa a quién
+## Revisiones
 
 Manel revisa a Evi, Aleix revisa a Manel y Evi revisa a Aleix. A Julen lo revisa uno distinto en cada bloque: Evi en el primero, Manel en el segundo y Aleix en el tercero. Todos revisan más o menos lo mismo.
 

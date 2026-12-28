@@ -45,6 +45,6 @@ No hagáis bucles que lean o escriban en la base de datos sin parar.
 
 Aprovechad la caché, que ya tienen preparada ArasaacService y FotoRepository.
 
-Si la consola de Firebase avisa de que nos acercamos al límite, decídselo a Julen.
+Si la consola de Firebase avisa de que nos acercamos al límite, avisad por el grupo.
 
 Las cifras exactas de cada límite están en la página de precios de Firebase, firebase.google.com/pricing.

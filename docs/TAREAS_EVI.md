@@ -1,6 +1,6 @@
-# Mis tareas, Evi
+# Evi
 
-Evi, aquí está todo lo que tienes que hacer, en orden y explicado paso a paso. Tu parte de Nakama es esta: inicio, menú del perfil, agenda y emociones con sus datos, mensajes y fechas, panel, menú de juegos y el juego Parejas.
+Inicio, menú del perfil, agenda y emociones con sus datos, mensajes y fechas, panel, menú de juegos y el juego Parejas.
 
 ## Antes de empezar
 
@@ -24,7 +24,7 @@ Tus pull requests los revisa Manel y tú revisas los de Aleix.
 - lib/models/agenda.dart y lib/models/emocion.dart
 - lib/widgets/estados.dart y lib/core/utils/fechas.dart
 
-Si necesitas cambiar algo fuera de esta lista, avisa antes a su dueño.
+Si necesitas cambiar algo fuera de esta lista, avisa antes por el grupo.
 
 ## Resumen de tus tareas
 

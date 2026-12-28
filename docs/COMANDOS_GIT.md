@@ -95,7 +95,7 @@ No se hacen commits en la rama de otro compañero.
 
 No se suben contraseñas ni claves.
 
-## Solo para Julen, el día 18 y el día 24
+## El día 18 y el día 24
 
 Para cerrar un hito se junta develop con main y se marca la versión. El día 18 es la v0.9 y el día 24 la v1.0.
 

@@ -22,9 +22,9 @@ Cada rama corresponde a una tarea del plan y dura como mucho un bloque de seis d
 
 ## Quién toca cada parte del código
 
-Cada carpeta del código tiene un responsable. Si necesitas cambiar algo fuera de tu zona, avisa antes a su responsable por el grupo y pídele que lo revise.
+Cada carpeta del código es de un integrante. Si necesitas cambiar algo fuera de tu zona, avisa antes por el grupo.
 
-| Carpeta | Responsable |
+| Carpeta | Integrante |
 | --- | --- |
 | lib/main.dart y lib/app, salvo lib/app/theme | Julen |
 | lib/models, salvo nota.dart, agenda.dart y emocion.dart | Julen |
@@ -57,7 +57,7 @@ Cada carpeta del código tiene un responsable. Si necesitas cambiar algo fuera d
 | lib/core/services/tts_service.dart y lib/core/services/voz_service.dart | Aleix |
 | test | Aleix |
 
-Hay tres archivos que usa todo el mundo y que solo cambia Julen, que son pubspec.yaml, app_router.dart y app_constants.dart. Si necesitas una librería nueva, una pantalla nueva en el menú o una constante, pídeselo a él.
+Hay tres archivos que usa todo el mundo, que son pubspec.yaml, app_router.dart y app_constants.dart. Si necesitas una librería nueva, una pantalla nueva en el menú o una constante, pídelo por el grupo.
 
 ## Los mensajes de commit
 

@@ -1,10 +1,8 @@
 # Inicio y menú del perfil
 
-Responsable: Evi. Revisa: Manel.
+Evi
 
 Después de entrar se ven los perfiles. Al abrir uno sale su menú, con un botón por función.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,8 +16,8 @@ Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 perfil_repository.dart y el tema.
 
 ## Cómo hacerlo
-S
-### Tarea 2 de Evi: Pantalla de inicio
+
+### Pantalla de inicio
 
 Días 4-6. Rama: feature/evi/inicio-perfil.
 
@@ -29,7 +27,7 @@ Días 4-6. Rama: feature/evi/inicio-perfil.
 
 Terminada cuando: Se ven los perfiles, se crea uno y se entra en otro con un código.
 
-### Tarea 3 de Evi: Menú del perfil con un botón de color por función e invitar con código
+### Menú del perfil con un botón de color por función e invitar con código
 
 Días 4-6. Rama: feature/evi/inicio-perfil.
 

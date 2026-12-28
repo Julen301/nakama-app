@@ -15,7 +15,7 @@ Cierra #<!-- número del issue -->
 - [ ] Funciona en Web
 - [ ] He hecho `git pull origin develop` y no hay conflictos
 - [ ] `flutter analyze` sin errores
-- [ ] Solo he tocado archivos de mi zona (o el dueño lo sabe)
+- [ ] Solo he tocado archivos de mi zona, o lo he avisado por el grupo
 - [ ] Capturas añadidas si cambia la interfaz
 
 ## Capturas

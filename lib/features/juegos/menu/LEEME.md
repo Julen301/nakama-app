@@ -1,10 +1,8 @@
 # Menú de juegos
 
-Responsable: Evi. Revisa: Manel.
+Evi
 
 Deja elegir entre los tres juegos. Aquí van también las piezas que comparten, para no hacerlas tres veces.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -20,7 +18,7 @@ Los tableros del perfil. Los tres juegos esperan a estas piezas: van primero, lo
 
 ## Cómo hacerlo
 
-### Tarea 11 de Evi: Menú de Juegos y piezas comunes de los juegos
+### Menú de Juegos y piezas comunes de los juegos
 
 Días 13-14. Rama: feature/evi/menu-juegos.
 

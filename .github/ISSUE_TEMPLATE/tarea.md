@@ -5,7 +5,7 @@ labels: tarea
 ---
 
 **Semana:** 
-**Responsable:** 
+**Integrante:** 
 **Rama:** `feature/<persona>/<tarea>`
 
 ## Qué hay que hacer

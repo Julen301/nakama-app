@@ -1,10 +1,8 @@
 # Hablar en pictogramas
 
-Responsable: Aleix. Revisa: Evi.
+Aleix
 
 El camino contrario: otra persona habla y su frase sale en dibujos.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ voz_service.dart, arasaac_service.dart y frases.dart.
 
 ## Cómo hacerlo
 
-### Tarea 7 de Aleix: Hablar en pictogramas
+### Hablar en pictogramas
 
 Días 7-12. Rama: feature/aleix/voz.
 

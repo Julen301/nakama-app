@@ -1,10 +1,8 @@
 # Panel
 
-Responsable: Evi. Revisa: Manel.
+Evi
 
 Resume los últimos siete días para la familia y el profesional. No es un diagnóstico y la pantalla lo tiene que decir.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ registro_repository.dart, emocion_repository.dart y el paquete fl_chart.
 
 ## Cómo hacerlo
 
-### Tarea 10 de Evi: Panel: frases por día, palabras más usadas y estado de ánimo
+### Panel: frases por día, palabras más usadas y estado de ánimo
 
 Días 13-18. Rama: feature/evi/panel.
 

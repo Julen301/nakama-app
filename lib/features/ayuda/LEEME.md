@@ -1,10 +1,8 @@
 # Ayudante
 
-Responsable: Aleix. Revisa: Evi.
+Aleix
 
 Enseña la app paso a paso y responde dudas de uso. Funciona en el móvil, sin inteligencia artificial externa.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -20,7 +18,7 @@ Las rutas de la app, para llevar a cada pantalla.
 
 ## Cómo hacerlo
 
-### Tarea 8 de Aleix: Ayudante: los temas y el buscador de respuestas
+### Ayudante: los temas y el buscador de respuestas
 
 Días 7-12. Rama: feature/aleix/ayudante.
 
@@ -31,7 +29,7 @@ Días 7-12. Rama: feature/aleix/ayudante.
 
 Terminada cuando: Responde a las preguntas de la lista y dice que no lo sabe cuando no lo sabe.
 
-### Tarea 9 de Aleix: Ayudante: pantalla de chat y visita guiada
+### Ayudante: pantalla de chat y visita guiada
 
 Días 7-12. Rama: feature/aleix/ayudante.
 

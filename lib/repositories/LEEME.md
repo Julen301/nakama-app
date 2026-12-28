@@ -1,10 +1,8 @@
 # Repositorios
 
-Responsable: Julen. Revisa: una persona distinta en cada bloque: Evi, Manel y Aleix.
+Julen
 
 El único sitio del código que lee y escribe en Firestore. Las pantallas siempre pasan por aquí.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -12,12 +10,12 @@ Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 | --- | --- |
 | auth_repository.dart | Registro, entrada y salida |
 | perfil_repository.dart | Perfiles e invitaciones con código |
-| tablero_repository.dart | De Manel. Tableros |
-| foto_repository.dart | De Manel. Fotos comprimidas, de 200 kilobytes como mucho |
+| tablero_repository.dart | Manel. Tableros |
+| foto_repository.dart | Manel. Fotos comprimidas, de 200 kilobytes como mucho |
 | registro_repository.dart | Frases dichas |
-| nota_repository.dart | De Aleix. Notas |
-| agenda_repository.dart | De Evi |
-| emocion_repository.dart | De Evi |
+| nota_repository.dart | Aleix. Notas |
+| agenda_repository.dart | Evi |
+| emocion_repository.dart | Evi |
 
 ## Qué necesita
 
@@ -25,7 +23,7 @@ Los modelos y firebase_providers.dart.
 
 ## Cómo hacerlo
 
-### Tarea 5 de Julen: Repositorios de cuentas, perfiles con invitaciones y registros
+### Repositorios de cuentas, perfiles con invitaciones y registros
 
 Días 3-4. Rama: feature/julen/datos.
 
@@ -35,7 +33,7 @@ Días 3-4. Rama: feature/julen/datos.
 
 Terminada cuando: Dos cuentas comparten un perfil y una tercera sin código no lo ve.
 
-### Tarea 6 de Manel: Repositorios de tableros y de fotos
+### Repositorios de tableros y de fotos
 
 Días 4-5. Rama: feature/manel/datos-tableros.
 
@@ -45,7 +43,7 @@ Días 4-5. Rama: feature/manel/datos-tableros.
 
 Terminada cuando: Un tablero y una foto se guardan y se leen en Firestore.
 
-### Tarea 5 de Aleix: Modelo y repositorio de notas
+### Modelo y repositorio de notas
 
 Días 3-4. Rama: feature/aleix/datos-notas.
 
@@ -55,7 +53,7 @@ Días 3-4. Rama: feature/aleix/datos-notas.
 
 Terminada cuando: Una nota se guarda y se lee en Firestore.
 
-### Tarea 1 de Evi: Modelos y repositorios de agenda y de emociones
+### Modelos y repositorios de agenda y de emociones
 
 Días 1-6. Rama: feature/evi/modelos-agenda.
 

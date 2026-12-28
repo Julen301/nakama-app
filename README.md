@@ -8,11 +8,11 @@ La hacemos con Flutter y Firebase, y todo lo que usamos es gratis.
 
 ## Cómo está este repositorio
 
-Lo he dejado vacío a propósito. Están las carpetas, las normas y la configuración, pero nada de código, porque cada uno escribe su parte. En cada carpeta he puesto un LEEME.md que explica de quién es, qué archivos van dentro y cuándo está terminada. Leedlo antes de empezar.
+Lo he dejado vacío a propósito. Están las carpetas, las normas y la configuración, pero nada de código, porque cada uno escribe su parte. En cada carpeta he puesto un LEEME.md que explica qué archivos van dentro y cuándo está terminada. Leedlo antes de empezar.
 
-## Quién hace qué
+## Equipo
 
-| Persona | Su parte | Rama para empezar |
+| Integrante | Parte | Rama |
 | --- | --- | --- |
 | Julen | Firebase, modelos, cuentas, perfiles, sugerencias, modo sin conexión y publicación | feature/julen/setup |
 | Evi | Inicio, menú del perfil, agenda y emociones con sus datos, mensajes y fechas, panel, menú de juegos y el juego Parejas | feature/evi/modelos-agenda |
@@ -23,9 +23,9 @@ Las demás ramas las creáis vosotros desde develop cuando os toque la tarea. Lo
 
 Cuando acabéis algo, abrid un pull request a develop. En main no subáis nada: la toco yo el día 18, con la v0.9, y el día 24, con la v1.0.
 
-## Lo primero lo hago yo
+## La configuración inicial
 
-Antes de que la app os arranque tengo que crear las carpetas de Android y web y conectar Firebase. Lo hago en mi rama y luego lo junto con develop. Dejo aquí los comandos por si hay que repetirlo:
+La app no arranca hasta que estén creadas las carpetas de Android y web y conectado Firebase. Estos son los comandos:
 
 ```bash
 flutter create . --platforms=android,web

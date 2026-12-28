@@ -1,6 +1,6 @@
-# Mis tareas, Manel
+# Manel
 
-Manel, aquí está todo lo que tienes que hacer, en orden y explicado paso a paso. Tu parte de Nakama es esta: tema y componentes, entrada y registro, servicio de ARASAAC, comunicar, tableros con sus datos y el juego Encuentra.
+Tema y componentes, entrada y registro, servicio de ARASAAC, comunicar, tableros con sus datos y el juego Encuentra.
 
 ## Antes de empezar
 
@@ -24,7 +24,7 @@ Tus pull requests los revisa Aleix y tú revisas los de Evi.
 - lib/core/services/arasaac_service.dart
 - lib/repositories/tablero_repository.dart y lib/repositories/foto_repository.dart
 
-Si necesitas cambiar algo fuera de esta lista, avisa antes a su dueño.
+Si necesitas cambiar algo fuera de esta lista, avisa antes por el grupo.
 
 ## Resumen de tus tareas
 
@@ -64,7 +64,7 @@ Terminada cuando: Tema en develop el día 3.
 
 ### Tarea 2. Componentes comunes: tarjeta de pictograma, buscador, botón grande y diálogos
 
-Rama: feature/manel/identidad-visual. Va en lib/widgets. Los mensajes de vacío, carga y error los hace Evi. El buscador usa tu servicio de ARASAAC, así que haz antes la tarea 5.
+Rama: feature/manel/identidad-visual. Va en lib/widgets. Los mensajes de vacío, carga y error están en estados.dart. El buscador usa tu servicio de ARASAAC, así que haz antes la tarea 5.
 
 1. La tarjeta de pictograma enseña la imagen de ARASAAC, una foto propia o, si no hay, el texto.
 2. El buscador pide una palabra y devuelve el dibujo elegido.
@@ -74,7 +74,7 @@ Terminada cuando: Los demás los usan en sus pantallas.
 
 ### Tarea 3. Pantallas de entrada y de registro
 
-Rama: feature/manel/entrada. Va en lib/features/auth. La lógica de la cuenta es del repositorio de Julen.
+Rama: feature/manel/entrada. Va en lib/features/auth. La lógica de la cuenta está en auth_repository.dart.
 
 1. En la entrada, email, contraseña y botón Entrar.
 2. En el registro, además, nombre y elegir familia o profesional.
@@ -128,7 +128,7 @@ Terminada cuando: Se forma una frase y se oye.
 
 ### Tarea 8. Comunicar: barra de sugerencias y botones Sí, No, Ayuda y Para
 
-Rama: feature/manel/comunicador. La lógica de las sugerencias la hace Julen. La barra ocupa siempre el mismo alto.
+Rama: feature/manel/comunicador. La lógica de las sugerencias está en prediccion.dart. La barra ocupa siempre el mismo alto.
 
 1. Enseña hasta cuatro sugerencias encima de los tableros.
 2. La barra no cambia de alto, para que los dibujos no se muevan de sitio.
@@ -162,7 +162,7 @@ Terminada cuando: Probados y contestados en menos de 48 horas.
 Rama: feature/manel/logo-icono. Los créditos de ARASAAC son obligatorios.
 
 1. Pon tu logo en la entrada.
-2. Genera el icono con flutter_launcher_icons. La librería la añade Julen.
+2. Genera el icono con flutter_launcher_icons.
 3. La pantalla Acerca de lleva el equipo, la versión y el texto de ARASAAC.
 
 Terminada cuando: El icono de Nakama sale en el móvil.

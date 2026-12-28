@@ -1,10 +1,8 @@
 # Tableros
 
-Responsable: Manel. Revisa: Aleix.
+Manel
 
 Aquí la familia prepara los dibujos que después salen en Comunicar.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -19,7 +17,7 @@ tablero_repository.dart, foto_repository.dart y el buscador de pictogramas.
 
 ## Cómo hacerlo
 
-### Tarea 9 de Manel: Tableros: crear, ordenar, borrar y editar, con pictogramas y fotos
+### Tableros: crear, ordenar, borrar y editar, con pictogramas y fotos
 
 Días 7-12. Rama: feature/manel/tableros.
 

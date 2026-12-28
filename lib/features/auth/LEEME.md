@@ -1,10 +1,8 @@
 # Entrada y registro
 
-Responsable: Manel. Revisa: Aleix.
+Manel
 
 La primera pantalla. Aquí se entra o se crea una cuenta de familia o de profesional.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -19,7 +17,7 @@ auth_repository.dart, que hace Julen.
 
 ## Cómo hacerlo
 
-### Tarea 3 de Manel: Pantallas de entrada y de registro
+### Pantallas de entrada y de registro
 
 Días 4-6. Rama: feature/manel/entrada.
 

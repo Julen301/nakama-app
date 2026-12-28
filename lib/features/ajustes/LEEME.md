@@ -1,10 +1,8 @@
 # Ajustes
 
-Responsable: Aleix. Revisa: Evi.
+Aleix
 
 Adapta la app a cada persona. Se guarda en el perfil, así que vale para todos los dispositivos.
-
-Esta carpeta está vacía a propósito. Lo que sigue es lo que hay que crear.
 
 ## Archivos
 
@@ -18,7 +16,7 @@ perfil_repository.dart y el servicio de voz.
 
 ## Cómo hacerlo
 
-### Tarea 1 de Aleix: Ajustes: tamaño, velocidad de la voz y alto contraste
+### Ajustes: tamaño, velocidad de la voz y alto contraste
 
 Días 4-6. Rama: feature/aleix/ajustes-notas.
 

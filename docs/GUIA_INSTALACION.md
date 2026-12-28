@@ -33,7 +33,7 @@ flutter doctor --android-licenses
 
 ## Descargar el proyecto
 
-Necesitas que Julen te haya invitado al repositorio. Cambia tu-rama por la tuya, que está en el documento Comandos de Git del equipo.
+Necesitas una invitación al repositorio. Cambia tu-rama por la tuya, que está en el documento Comandos de Git del equipo.
 
 ```
 git clone https://github.com/Julen301/nakama-app.git
@@ -43,9 +43,9 @@ git pull origin develop
 flutter pub get
 ```
 
-> **Nota.** hasta que Julen junte el primer pull request, el repositorio no tiene código y la app no arranca. Es normal.
+> **Nota.** la app no arranca hasta que la base esté en develop.
 
-## La primera configuración, solo Julen
+## La primera configuración
 
 Se hace una vez. Después los demás solo tienen que descargar los cambios.
 
@@ -132,7 +132,7 @@ firebase deploy --only hosting
 | No existe firebase_options.dart | Falta la configuración de Firebase. Trae lo último de develop |
 | Error en una línea de pubspec.yaml | Revisa comillas y espacios de esa línea. El sangrado importa |
 | Versión mínima de Android | Comprueba minSdk = 23 |
-| No tienes permiso para ver estos datos | Las reglas publicadas no son las del repositorio. Avisa a Julen |
+| No tienes permiso para ver estos datos | Las reglas publicadas no son las del repositorio. Avisa por el grupo |
 | El micrófono no funciona en el emulador | Actívalo en los controles extendidos del emulador, apartado Microphone |
 | Avisos amarillos de librerías al compilar | No impiden que funcione. Solo importan los errores |
 | Nada funciona después de cambiar de rama | Ejecuta flutter clean y después flutter pub get |
