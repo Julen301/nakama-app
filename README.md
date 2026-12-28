@@ -8,7 +8,7 @@ La hacemos con Flutter y Firebase, y todo lo que usamos es gratis.
 
 ## Cómo está este repositorio
 
-Lo he dejado vacío a propósito. Están las carpetas, las normas y la configuración, pero nada de código, porque cada uno escribe su parte. En cada carpeta he puesto un LEEME.md que explica qué archivos van dentro y cuándo está terminada. Leedlo antes de empezar.
+Están las carpetas, las normas, la configuración y el arranque de la app, ya conectada a Firebase. Lo demás se va subiendo según el plan. En cada carpeta hay un LEEME.md que explica qué archivos van dentro y cuándo está terminada. Leedlo antes de empezar.
 
 ## Equipo
 
@@ -25,19 +25,7 @@ Cuando acabéis algo, abrid un pull request a develop. En main no subáis nada: 
 
 ## La configuración inicial
 
-La app no arranca hasta que estén creadas las carpetas de Android y web y conectado Firebase. Estos son los comandos:
-
-```bash
-flutter create . --platforms=android,web
-flutter pub get
-flutterfire configure --project=veu-dam --platforms=android,web
-```
-
-Después quedan tres cosas a mano:
-
-- Poner minSdk = 23 en android/app/build.gradle.kts, porque Firebase lo pide.
-- Añadir los permisos de internet y de micrófono en android/app/src/main/AndroidManifest.xml.
-- Borrar test/widget_test.dart, que lo crea Flutter y aquí no sirve.
+Las carpetas de Android y web están creadas y la app está conectada a Firebase, así que no hay que repetir flutter create ni flutterfire configure.
 
 ## Para empezar vosotros
 

@@ -1,45 +1,45 @@
 # Quién revisa cada zona.
-# Sustituye los @usuario-... por los nombres de usuario reales de GitHub.
+# Faltan los usuarios de Manel y de Aleix: hay que cambiar sus @usuario-... por los reales.
 # Si una ruta encaja con varias líneas, manda la última.
 
-*                                               @usuario-julen
-/lib/app/                                       @usuario-julen
+*                                               @Julen301
+/lib/app/                                       @Julen301
 /lib/app/theme/                                 @usuario-manel
-/lib/core/services/                             @usuario-julen
-/lib/core/utils/                                @usuario-julen
-/lib/models/                                    @usuario-julen
-/lib/repositories/                              @usuario-julen
+/lib/core/services/                             @Julen301
+/lib/core/utils/                                @Julen301
+/lib/models/                                    @Julen301
+/lib/repositories/                              @Julen301
 /lib/widgets/                                   @usuario-manel
 /lib/features/auth/                             @usuario-manel
-/lib/features/perfiles/                         @usuario-evi
+/lib/features/perfiles/                         @eviosa2003-rgb
 /lib/features/comunicador/                      @usuario-manel
 /lib/features/voz/                              @usuario-aleix
 /lib/features/tableros/                         @usuario-manel
-/lib/features/agenda/                           @usuario-evi
-/lib/features/emociones/                        @usuario-evi
-/lib/features/juegos/menu/                      @usuario-evi
+/lib/features/agenda/                           @eviosa2003-rgb
+/lib/features/emociones/                        @eviosa2003-rgb
+/lib/features/juegos/menu/                      @eviosa2003-rgb
 /lib/features/juegos/encuentra/                 @usuario-manel
-/lib/features/juegos/parejas/                   @usuario-evi
+/lib/features/juegos/parejas/                   @eviosa2003-rgb
 /lib/features/juegos/frase/                     @usuario-aleix
 /lib/features/notas/                            @usuario-aleix
-/lib/features/panel/                            @usuario-evi
+/lib/features/panel/                            @eviosa2003-rgb
 /lib/features/ayuda/                            @usuario-aleix
 /lib/features/ajustes/                          @usuario-aleix
 /test/                                          @usuario-aleix
 /assets/images/                                 @usuario-manel
 /lib/core/services/datos_ejemplo.dart           @usuario-aleix
 /lib/core/utils/frases.dart                     @usuario-aleix
-/lib/repositories/agenda_repository.dart        @usuario-evi
-/lib/repositories/emocion_repository.dart       @usuario-evi
-/firestore.rules                                @usuario-julen
+/lib/repositories/agenda_repository.dart        @eviosa2003-rgb
+/lib/repositories/emocion_repository.dart       @eviosa2003-rgb
+/firestore.rules                                @Julen301
 /lib/models/nota.dart                           @usuario-aleix
-/lib/models/agenda.dart                         @usuario-evi
-/lib/models/emocion.dart                        @usuario-evi
+/lib/models/agenda.dart                         @eviosa2003-rgb
+/lib/models/emocion.dart                        @eviosa2003-rgb
 /lib/repositories/nota_repository.dart          @usuario-aleix
 /lib/repositories/tablero_repository.dart       @usuario-manel
 /lib/repositories/foto_repository.dart          @usuario-manel
 /lib/core/services/tts_service.dart             @usuario-aleix
 /lib/core/services/voz_service.dart             @usuario-aleix
 /lib/core/services/arasaac_service.dart         @usuario-manel
-/lib/core/utils/fechas.dart                     @usuario-evi
-/lib/widgets/estados.dart                       @usuario-evi
+/lib/core/utils/fechas.dart                     @eviosa2003-rgb
+/lib/widgets/estados.dart                       @eviosa2003-rgb
